@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "icon": "icons/icon.png",
+  "spirit": "icons/spirit.png",
+  "bg": { "dir": "gifs/bankai_bg/", "count": 37, "ext": ".jpg", "fps": 8.3 },
+  "splash": { "dir": "gifs/bankai_splash/", "count": 38, "ext": ".jpg", "fps": 13.7 },
+  "sfx": {
+    "open": "audios/open.wav",
+    "close": "audios/close.wav",
+    "cmdOpen": "audios/cmd_open.wav",
+    "cmdClose": "audios/cmd_close.wav"
+  }
+}
