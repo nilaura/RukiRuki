@@ -1,0 +1,50 @@
+<b>v2.5</b>
+- fixed ur config not loading when u run the script, the config u save or load is the one that loads next time now
+- turning auto save off stays off now
+- reset to defaults stays reset now instead of coming back next time
+- if ur autoload config gets deleted it goes back to default instead of nothing
+- messages that are just numbers or symbols dont get translated anymore
+- translating breaks less when lots of ppl are chatting
+- if u send 2 messages fast they go out in the right order now
+- runs smoother when ur in a server for a long time
+- lowering messages kept in logs clears the old ones right away
+- changing a setting right before u rejoin doesnt get lost anymore
+
+<b>v2.4</b>
+- added a no accents setting so translations dont have stuff like é or ñ , japanese and stuff stays the same
+- settings save on their own now, u dont have to make a config first
+- cant drag the menu off ur screen anymore
+- floating button stays where u drag it now
+- tapping the floating button when its locked always works now
+- dropdowns dont pop the keyboard up on phones anymore
+- keybinds cancel after a few seconds if u dont press anything
+- error popups dont spam u when translating breaks
+- cmd bar tells u when u forget to type the language or config name
+- fixed recommendations getting stuck on sending
+- fixed the http 429 error, if google blocks u for translating too much it switches to a backup
+
+<b>v2.3</b>
+- menu key is right alt now, home key doesnt switch modes anymore
+- ; opens the cmd bar from anywhere, u can turn it off in settings
+- new cmds say , what , back and load , type help to see what they do
+- cmd bar shows ur recent languages when u open it
+- u can misspell languages and it still finds them
+- loads way faster
+- "include my original" only shows on ur screen now, it doesnt get sent anymore
+- fixed a bunch of bugs
+
+<b>v2.2</b>
+- added cmd bar mode
+- translations can show right next to the message like name: hola ( hello )
+- clean chat option so only ur messages get translated
+- floating rukia button for phones, u can resize it and drag it anywhere
+- menu fits on phones now
+- option to load hidden
+- info tab with credits , discord and recommendations
+- the preview shows right above what ur typing now
+
+<b>v1.0</b>
+- first release
+- translate what u send into 133 languages right from the chat bar
+- translates other players into ur language
+- notifications , logs and configs with autoload
