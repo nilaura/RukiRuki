@@ -1,13 +1,16 @@
 {
-  "version": 1,
+  "version": 2,
   "icon": "icons/icon.png",
   "spirit": "icons/spirit.png",
-  "bg": { "dir": "gifs/bankai_bg/", "count": 37, "ext": ".jpg", "fps": 8.3 },
-  "splash": { "dir": "gifs/bankai_splash/", "count": 38, "ext": ".jpg", "fps": 13.7 },
+  "bg": { "dir": "gifs/bankai_bg/", "count": 37, "ext": ".jpg", "fps": 11 },
+  "splash": { "dir": "gifs/bankai_splash/", "count": 38, "ext": ".jpg", "fps": 16 },
+  "info": { "dir": "gifs/shirayuki_info/", "count": 22, "ext": ".jpg", "fps": 10 },
   "sfx": {
     "open": "audios/open.wav",
     "close": "audios/close.wav",
     "cmdOpen": "audios/cmd_open.wav",
-    "cmdClose": "audios/cmd_close.wav"
+    "cmdClose": "audios/cmd_close.wav",
+    "click": "audios/click.wav",
+    "toggle": "audios/toggle.wav"
   }
 }

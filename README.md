@@ -16,8 +16,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/nilaura/RukiRuki/main
 - `manifest.json` - tells the script what art to grab from here
 - `icons/` - menu icon + the lil snow spirit that hops when it loads
 - `gifs/bankai_bg/` - the bankai gif behind the menu (37 frames)
-- `gifs/bankai_splash/` - the gif on the load splash + info tab (38 frames)
-- `audios/` - the icy chimes for when the menu / cmd bar opens n closes
+- `gifs/bankai_splash/` - the gif on the load splash + translator tab (38 frames)
+- `gifs/shirayuki_info/` - sode no shirayuki gif on the info tab (22 frames)
+- `audios/` - the icy chimes for when the menu / cmd bar opens n closes + the lil click n toggle sounds
 
 ## how the art loads
 
