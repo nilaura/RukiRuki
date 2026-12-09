@@ -1,0 +1,6 @@
+<b>v1.0</b>
+- first version!! one loadstring for every game ruki has a script for
+- it checks what game ur in (every place in it counts) n loads the right script by itself
+- no script for ur game yet? it tells u n lets u use rukitranslate instead
+- tells u if a script is patched or getting fixed before it loads anything
+- brand new notifications w snow, the game icon, sounds n buttons
