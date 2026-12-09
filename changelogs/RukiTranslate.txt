@@ -1,3 +1,11 @@
+<b>v2.6.1</b>
+- fixed the dropdowns (send messages in, translate into, mode n all that) showing up twice
+
+<b>v2.6</b>
+- running it again doesnt stack a 2nd menu on top anymore (thats where the double tabs came from)
+- if it ever breaks while loading it cleans up after itself n tells u why, instead of leaving half a menu
+- a tab cant show up twice anymore
+
 <b>v2.5</b>
 - fixed ur config not loading when u run the script, the config u save or load is the one that loads next time now
 - turning auto save off stays off now
