@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1796788765,
+ "updated": 1796821040,
  "site": "https://rukiruki.web.app/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.web.app/s/RukiLoader.luau\"))()",
@@ -30,7 +30,7 @@
    ],
    "name": "RukiTranslate",
    "load": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/nilaura/RukiRuki/main/RukiTranslate.luau\"))()",
-   "version": "2.5",
+   "version": "2.6.1",
    "about": "translates roblox chat both ways. u type in ur language n it sends in theirs, n everyone elses messages show up in urs",
    "features": [
     "translates what u send into any language, right in the real roblox chat bar",
@@ -51,7 +51,7 @@
     "lowering messages kept in logs clears the old ones right away",
     "changing a setting right before u rejoin doesnt get lost anymore"
    ],
-   "updated": 1796773743
+   "updated": 1796821040
   }
  ],
  "games": []
