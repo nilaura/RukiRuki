@@ -2,7 +2,7 @@
 
 ruki scripts BWAHAHAHAHHA. one loader for every game ruki has a script for, rukitranslate, n the rukiruki bot
 
-site: https://nilaura.github.io/RukiRuki/ · discord: https://discord.com/invite/XjuznVzQ6p
+site: https://rukiruki.web.app · discord: https://discord.com/invite/XjuznVzQ6p
 
 ## rukiloader (use this one)
 
