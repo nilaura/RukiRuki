@@ -1,0 +1,3296 @@
+{
+ "version": "3.9",
+ "commands": [
+  {
+   "name": "script",
+   "desc": "grab one of flusterchans scripts ❄",
+   "options": [
+    {
+     "name": "script",
+     "desc": "which one, leave it empty for RukiTranslate",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "postscript",
+   "desc": "post a script in a channel for everyone to copy (owner)",
+   "options": [
+    {
+     "name": "script",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "channel",
+     "desc": "where to post it",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "message",
+     "desc": "something to say above it (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "about",
+     "desc": "explain what the script does (optional, it already has one for the known ones)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "ping",
+     "desc": "ping everyone / a role with it (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "picture",
+     "desc": "a pic to show with it (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": null
+  },
+  {
+   "name": "changelog",
+   "desc": "whats new in a script or in the bot 📜",
+   "options": [
+    {
+     "name": "script",
+     "desc": "which one (or Ruki♡Bot for the bot), leave it empty for RukiTranslate",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "version",
+     "desc": "like 2.4, leave it empty for the newest",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "addlog",
+   "desc": "paste an update log for a script (owner)",
+   "options": [
+    {
+     "name": "script",
+     "desc": "which one",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "post_in",
+     "desc": "where to post it (empty = the update log channel)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": null
+  },
+  {
+   "name": "removelog",
+   "desc": "delete a pasted update log (owner)",
+   "options": [
+    {
+     "name": "script",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "version",
+     "desc": "like 2.5",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": null
+  },
+  {
+   "name": "scriptinfo",
+   "desc": "change what a script says it does (owner)",
+   "options": [
+    {
+     "name": "script",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": null
+  },
+  {
+   "name": "translate",
+   "desc": "translate some text ✉",
+   "options": [
+    {
+     "name": "text",
+     "desc": "what to translate",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "to",
+     "desc": "what language (default english)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "rukia",
+   "desc": "a rukia gif: just her, bankai or chappy ❄",
+   "options": [
+    {
+     "name": "gif_type",
+     "desc": "which one (default: just rukia)",
+     "required": false,
+     "choices": [
+      "rukia ❄",
+      "bankai ⚔",
+      "chappy ✿"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "suggest",
+   "desc": "send an idea or a bug for flusterchans scripts ✉",
+   "options": [
+    {
+     "name": "idea",
+     "desc": "ur idea or the bug u found",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "script",
+     "desc": "which script its for (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "status",
+   "desc": "is everything working? ☁",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "stats",
+   "desc": "ruki stats ★",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "help",
+   "desc": "everything ruki can do ♡",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "setup",
+   "desc": "set up my channels, mod roles + switches for ur server ⚙",
+   "options": [],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": null
+  },
+  {
+   "name": "honeypot",
+   "desc": "turn a channel into a trap that kicks / bans spam bots who post in it 🍯",
+   "options": [
+    {
+     "name": "channel",
+     "desc": "the channel to use as the honeypot (i set its perms up for u)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "action",
+     "desc": "what happens to whoever posts there",
+     "required": false,
+     "choices": [
+      "kick (softban, also deletes their msgs)",
+      "ban",
+      "turn it off"
+     ]
+    },
+    {
+     "name": "log",
+     "desc": "where i tell u who i caught (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": null
+  },
+  {
+   "name": "perms",
+   "desc": "set a category (or some of its channels) to open / low / read only / hidden 🔒",
+   "options": [
+    {
+     "name": "category",
+     "desc": "the category",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "level",
+     "desc": "how locked it should be",
+     "required": true,
+     "choices": [
+      "open — everyone can see + talk",
+      "low — can talk, but no pics / links / @everyone / threads",
+      "medium — read only (can react, cant talk)",
+      "high — hidden, only mods can see it"
+     ]
+    },
+    {
+     "name": "role",
+     "desc": "who it applies to (default: everyone)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_channels"
+   ],
+   "group": null
+  },
+  {
+   "name": "mode",
+   "desc": "how i act w u 💗 flirty, nurture, tsundere or normal",
+   "options": [
+    {
+     "name": "mode",
+     "desc": "pick one, it only changes how i am w u",
+     "required": true,
+     "choices": [
+      "🌙 normal · just me, how i always am",
+      "💗 flirty · i flirt back n play along~",
+      "🤍 nurture · soft caring mommy mode, i take care of u",
+      "😤 tsundere · extra tsundere. i dont care about u (i do)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "hug",
+   "desc": "hug someone ♡",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to hug",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "kiss",
+   "desc": "kiss someone (or rukia…) 💋",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to kiss",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "cuddle",
+   "desc": "cuddle someone ♡",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to cuddle",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "pat",
+   "desc": "headpats ✿",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to pat",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "holdhands",
+   "desc": "hold someones hand ♡",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to hold hands with",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "dropkick",
+   "desc": "rukia style dropkick ✿",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to dropkick",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "slap",
+   "desc": "slap someone 💢",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to slap",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "beatup",
+   "desc": "beat someone up 👊",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to beat up",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "poke",
+   "desc": "poke someone 👉",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to poke",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "bite",
+   "desc": "bite someone >:3",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to bite",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "highfive",
+   "desc": "high five ✋",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to high five",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "cry",
+   "desc": "cry.. 😭",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to cry on (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "blush",
+   "desc": "blush.. 😳",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to blush at (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "pout",
+   "desc": "pout 😤",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to pout at (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "neckbite",
+   "desc": "bite someones neck..",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to bite",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "lick",
+   "desc": "lick someone..",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to lick",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "spank",
+   "desc": "spank someone..",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to spank",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "hickey",
+   "desc": "give someone a hickey..",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to give a hickey to",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "pindown",
+   "desc": "pin someone down..",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to pin down",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "lapsit",
+   "desc": "sit on someones lap..",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to sit on",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match (girl = a girl doing it to a guy)",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "interact",
+   "desc": "every action in one place: hug, pat, boop, dropkick, dance… ♡",
+   "options": [
+    {
+     "name": "action",
+     "desc": "type to search, or leave it empty for a menu w dropdowns",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "who",
+     "desc": "who to do it to (some dont need anyone)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "nsfwinteract",
+   "desc": "the spicy actions, only in nsfw channels 🔞",
+   "options": [
+    {
+     "name": "action",
+     "desc": "type to search",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "who",
+     "desc": "who to do it to",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "gender",
+     "desc": "optional, picks gifs that match",
+     "required": false,
+     "choices": [
+      "girl (a girl doing it to a guy)",
+      "guy (a guy doing it to a girl)",
+      "girl x girl",
+      "guy x guy",
+      "any (random gifs)"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "settings",
+   "desc": "ur own settings: action gifs, nsfw actions, level msgs, translate ⚙",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "lb",
+   "desc": "server leaderboards: hugs, kisses, levels, snowflakes.. ★",
+   "options": [
+    {
+     "name": "board",
+     "desc": "which one (type to search, default hugs)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "marry",
+   "desc": "propose to someone 💍",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to marry",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "divorce",
+   "desc": "end ur marriage 💔",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "profile",
+   "desc": "someones hugs, kisses, marriage, level, snowflakes ♡",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "ship",
+   "desc": "how good are 2 ppl together ♡",
+   "options": [
+    {
+     "name": "a",
+     "desc": "first person",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "b",
+     "desc": "second person (empty = u)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "8ball",
+   "desc": "ask rukia a yes or no question",
+   "options": [
+    {
+     "name": "question",
+     "desc": "ur question",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "rate",
+   "desc": "rukia rates anything out of 10",
+   "options": [
+    {
+     "name": "thing",
+     "desc": "what to rate",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "roast",
+   "desc": "rukia roasts someone (lightly)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who gets roasted",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "dailyrukia",
+   "desc": "ur luck for today ☆",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "whoisthegoat",
+   "desc": "who is the goat 🐐",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "coinflip",
+   "desc": "flip a coin 🪙",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "choose",
+   "desc": "rukia picks for u",
+   "options": [
+    {
+     "name": "options",
+     "desc": "split them w commas, like: pizza, ramen, sushi",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "daily",
+   "desc": "free snowflakes every day ❄",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "give",
+   "desc": "give someone snowflakes ❄",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who gets them",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "amount",
+     "desc": "how many",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "trivia",
+   "desc": "bleach trivia, first right answer wins snowflakes ❓",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "afk",
+   "desc": "tell ppl ur afk when they ping u",
+   "options": [
+    {
+     "name": "reason",
+     "desc": "why (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "remind",
+   "desc": "ill ping u later ⏰ (leave it empty to see / cancel ur reminders)",
+   "options": [
+    {
+     "name": "when",
+     "desc": "like 10m, 2h, 1d 3h",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "what",
+     "desc": "what to remind u about",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "birthday",
+   "desc": "tell rukia ur birthday 🎂",
+   "options": [
+    {
+     "name": "month",
+     "desc": "1-12",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "day",
+     "desc": "1-31",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "poll",
+   "desc": "quick poll w buttons 📊",
+   "options": [
+    {
+     "name": "question",
+     "desc": "the question",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "options",
+     "desc": "choices split by commas, like: yes, no, maybe",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "minutes",
+     "desc": "how long (default 60)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "roblox user",
+   "desc": "look up a roblox user ☆",
+   "options": [
+    {
+     "name": "user",
+     "desc": "name or id, it suggests ppl as u type",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "roblox"
+  },
+  {
+   "name": "roblox game",
+   "desc": "search a roblox game 🎮",
+   "options": [
+    {
+     "name": "game",
+     "desc": "type to search, it suggests games",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "roblox"
+  },
+  {
+   "name": "roblox group",
+   "desc": "look up a roblox group 👥",
+   "options": [
+    {
+     "name": "group",
+     "desc": "type to search",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "roblox"
+  },
+  {
+   "name": "roblox robux",
+   "desc": "robux after tax + how much its worth in devex 💸",
+   "options": [
+    {
+     "name": "amount",
+     "desc": "how many robux",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "roblox"
+  },
+  {
+   "name": "anime",
+   "desc": "look up an anime 📺",
+   "options": [
+    {
+     "name": "name",
+     "desc": "the anime",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "waifu",
+   "desc": "a random anime waifu (or husbando) ♡",
+   "options": [
+    {
+     "name": "kind",
+     "desc": "waifu or husbando (default: waifu)",
+     "required": false,
+     "choices": [
+      "waifu 💗",
+      "husbando 💙"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "zzz",
+   "desc": "zenless zone zero profile by uid ⚡",
+   "options": [
+    {
+     "name": "uid",
+     "desc": "their zzz uid",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "hsr",
+   "desc": "honkai star rail profile by uid 🚂",
+   "options": [
+    {
+     "name": "uid",
+     "desc": "their hsr uid",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "genshin",
+   "desc": "genshin profile by uid 🌸",
+   "options": [
+    {
+     "name": "uid",
+     "desc": "their genshin uid",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "fortnite",
+   "desc": "someones fortnite stats 🎯",
+   "options": [
+    {
+     "name": "name",
+     "desc": "their epic name",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "platform",
+     "desc": "which account type (default epic)",
+     "required": false,
+     "choices": [
+      "epic",
+      "playstation",
+      "xbox"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "watch",
+   "desc": "watch youtube together in vc (or get a watch party for other sites) 📺",
+   "options": [
+    {
+     "name": "link",
+     "desc": "optional, a netflix / crunchyroll / etc link",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "music play",
+   "desc": "play a song or playlist (youtube / soundcloud / spotify / apple music / deezer)",
+   "options": [
+    {
+     "name": "song",
+     "desc": "a song name, or a link to a song / playlist / album (spotify, soundcloud, youtube..)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music skip",
+   "desc": "skip this song",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music stop",
+   "desc": "stop + clear the queue + leave",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music pause",
+   "desc": "pause / resume",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music seek",
+   "desc": "jump to a time in the song (1:30) or move it (+10 / -15)",
+   "options": [
+    {
+     "name": "position",
+     "desc": "like 1:30, 90, 2m5s, or +10 / -15 to go forward / back from where it is",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music queue",
+   "desc": "whats coming up",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music now",
+   "desc": "whats playing rn",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music history",
+   "desc": "songs that played here lately (and play them again) 📜",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music top",
+   "desc": "someones most played songs, here + on spotify 🏆",
+   "options": [
+    {
+     "name": "user",
+     "desc": "whose songs (empty = urs)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music loop",
+   "desc": "loop the song, the queue, or nothing",
+   "options": [
+    {
+     "name": "mode",
+     "desc": "",
+     "required": true,
+     "choices": [
+      "off",
+      "song",
+      "queue"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music shuffle",
+   "desc": "shuffle the queue",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music remove",
+   "desc": "take a song out of the queue",
+   "options": [
+    {
+     "name": "number",
+     "desc": "its number in /music queue",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "music leave",
+   "desc": "make me leave the vc",
+   "options": [],
+   "perms": null,
+   "group": "music"
+  },
+  {
+   "name": "ban",
+   "desc": "ban someone, cutely 🔨 (mods)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to ban",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "reason",
+     "desc": "why (they see it in their dms)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "duration",
+     "desc": "like 1d, 7d, 30d (empty = forever)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "delete",
+     "desc": "delete their recent msgs",
+     "required": false,
+     "choices": [
+      "dont delete",
+      "last hour",
+      "last day",
+      "last 7 days"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "kick",
+   "desc": "dropkick someone out of the server 🦵 (mods)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to kick",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "reason",
+     "desc": "why (they see it in their dms)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "timeout",
+   "desc": "freeze someone so they cant talk ❄ (mods)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "duration",
+     "desc": "like 10m, 2h, 1d (max 28d)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "reason",
+     "desc": "why (they see it in their dms)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "untimeout",
+   "desc": "unfreeze someone ☀ (mods)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "unban",
+   "desc": "let someone back in 🌸 (mods)",
+   "options": [
+    {
+     "name": "user",
+     "desc": "who (pick from the list or paste their id)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "warn",
+   "desc": "warn someone (they get a dm) ⚠ · leave reason empty to see their warnings (mods)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "reason",
+     "desc": "why (they see it in their dms) · empty = show their warnings",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "say",
+   "desc": "make rukia say something (mods)",
+   "options": [
+    {
+     "name": "message",
+     "desc": "what to say (\\n = new line)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "channel",
+     "desc": "where (empty = here)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "fancy",
+     "desc": "put it in a cute box",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "purge",
+   "desc": "delete the last messages here 🧹 (mods)",
+   "options": [
+    {
+     "name": "amount",
+     "desc": "how many (1-100)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "who",
+     "desc": "only theirs (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "slowmode",
+   "desc": "set slowmode here 🐢 (mods)",
+   "options": [
+    {
+     "name": "seconds",
+     "desc": "0 turns it off",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "userinfo",
+   "desc": "someones discord info ☆",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "serverinfo",
+   "desc": "this servers info ★",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "color",
+   "desc": "show a hex color (or a random one) 🎨",
+   "options": [
+    {
+     "name": "hex",
+     "desc": "like ffaad0 or #7ac8ff (empty = random)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "seduce",
+   "desc": "try to seduce rukia..",
+   "options": [],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "thirst",
+   "desc": "how thirsty is a message..",
+   "options": [
+    {
+     "name": "text",
+     "desc": "the message",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "rank",
+   "desc": "ur level card in this server ✦",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "snipe",
+   "desc": "see the last deleted (or edited) msg here 👀",
+   "options": [
+    {
+     "name": "kind",
+     "desc": "deleted or edited",
+     "required": false,
+     "choices": [
+      "deleted",
+      "edited"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "confess",
+   "desc": "send an anonymous confession 💌",
+   "options": [
+    {
+     "name": "confession",
+     "desc": "what u wanna say (nobody sees who sent it)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "giveaway start",
+   "desc": "start a giveaway",
+   "options": [
+    {
+     "name": "prize",
+     "desc": "what they win",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "duration",
+     "desc": "like 30m, 2h, 1d",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "winners",
+     "desc": "how many winners",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "channel",
+     "desc": "where (empty = here)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": "giveaway"
+  },
+  {
+   "name": "giveaway end",
+   "desc": "end a giveaway now",
+   "options": [
+    {
+     "name": "giveaway",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": "giveaway"
+  },
+  {
+   "name": "giveaway reroll",
+   "desc": "pick new winners",
+   "options": [
+    {
+     "name": "giveaway",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": "giveaway"
+  },
+  {
+   "name": "editbotprofile",
+   "desc": "give rukia her own name, pfp, banner, color + bio in this server ✿",
+   "options": [
+    {
+     "name": "name",
+     "desc": "what i should be called here",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "pfp",
+     "desc": "my pfp in this server",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "banner",
+     "desc": "my banner in this server",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "color",
+     "desc": "my color here, like ffaad0",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "description",
+     "desc": "my about me in this server",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "reset",
+     "desc": "go back to normal rukia",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": null
+  },
+  {
+   "name": "persona",
+   "desc": "same as /editbotprofile: rukias name, pfp, banner, color + bio here ✿",
+   "options": [
+    {
+     "name": "name",
+     "desc": "what i should be called here",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "pfp",
+     "desc": "my pfp in this server",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "banner",
+     "desc": "my banner in this server",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "color",
+     "desc": "my color here, like ffaad0",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "description",
+     "desc": "my about me in this server",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "reset",
+     "desc": "go back to normal rukia",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "manage_guild"
+   ],
+   "group": null
+  },
+  {
+   "name": "snow bal",
+   "desc": "how many snowflakes someone has",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow work",
+   "desc": "do a job for snowflakes (every hour)",
+   "options": [],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow beg",
+   "desc": "beg rukia for snowflakes (every 5 min)",
+   "options": [],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow fish",
+   "desc": "ice fishing~ sell what u catch (every 30s)",
+   "options": [],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow inv",
+   "desc": "ur fish + items",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow sell",
+   "desc": "sell ur fish for snowflakes",
+   "options": [
+    {
+     "name": "fish",
+     "desc": "just one kind (empty = all of them)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow slots",
+   "desc": "spin the slots ❄🌸🐰💎",
+   "options": [
+    {
+     "name": "bet",
+     "desc": "how many snowflakes (10 - 50,000)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow flip",
+   "desc": "bet snowflakes on a coin flip 🪙",
+   "options": [
+    {
+     "name": "bet",
+     "desc": "how many (10 - 50,000)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "side",
+     "desc": "heads or tails",
+     "required": true,
+     "choices": [
+      "heads",
+      "tails"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "snow shop",
+   "desc": "badges, titles + card colors for ur /profile and /rank",
+   "options": [],
+   "perms": null,
+   "group": "snow"
+  },
+  {
+   "name": "fun tod",
+   "desc": "truth or dare 💬🔥",
+   "options": [
+    {
+     "name": "pick",
+     "desc": "truth, dare or random",
+     "required": false,
+     "choices": [
+      "truth",
+      "dare",
+      "random"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun wyr",
+   "desc": "would u rather.. (vote w buttons)",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun nhie",
+   "desc": "never have i ever.. (vote w buttons)",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun compliment",
+   "desc": "rukia says something nice about someone",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun pickup",
+   "desc": "a pickup line (use it on someone if u dare)",
+   "options": [
+    {
+     "name": "who",
+     "desc": "who to use it on (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun joke",
+   "desc": "a joke (no promises its funny)",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun fact",
+   "desc": "a random fact 🧠",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun zanpakuto",
+   "desc": "what would ur zanpakuto be ⚔️",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun squad",
+   "desc": "which gotei 13 squad are u in",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun reiatsu",
+   "desc": "how strong is ur spirit pressure today",
+   "options": [
+    {
+     "name": "who",
+     "desc": "leave empty for urself",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun uwu",
+   "desc": "uwu-ify some text",
+   "options": [
+    {
+     "name": "text",
+     "desc": "the text",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun mock",
+   "desc": "mOcK sOmE tExT",
+   "options": [
+    {
+     "name": "text",
+     "desc": "the text",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun cat",
+   "desc": "a random cat 🐱",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun dog",
+   "desc": "a random dog 🐶",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "fun fox",
+   "desc": "a random fox 🦊",
+   "options": [],
+   "perms": null,
+   "group": "fun"
+  },
+  {
+   "name": "play tictactoe",
+   "desc": "tic tac toe vs a friend (or rukia) ❌⭕",
+   "options": [
+    {
+     "name": "vs",
+     "desc": "who to play (empty = rukia)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "play connect4",
+   "desc": "connect 4 vs a friend (or rukia) 🔴🟡",
+   "options": [
+    {
+     "name": "vs",
+     "desc": "who to play (empty = rukia)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "play hangman",
+   "desc": "guess the word, anyone can help 🪢",
+   "options": [],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "play blackjack",
+   "desc": "blackjack vs rukia 🃏 (bet snowflakes if u want)",
+   "options": [
+    {
+     "name": "bet",
+     "desc": "snowflakes to bet (0 = just for fun)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "play higherlower",
+   "desc": "higher or lower, keep the streak going 🔢",
+   "options": [],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "play rps",
+   "desc": "rock paper scissors vs me, or duel a friend ✂️",
+   "options": [
+    {
+     "name": "pick",
+     "desc": "ur pick (to play me)",
+     "required": false,
+     "choices": [
+      "🪨 rock",
+      "📄 paper",
+      "✂️ scissors"
+     ]
+    },
+    {
+     "name": "vs",
+     "desc": "a friend to duel instead",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "play scramble",
+   "desc": "unscramble the word, first to type it wins 🔤",
+   "options": [],
+   "perms": null,
+   "group": "play"
+  },
+  {
+   "name": "generatescript",
+   "desc": "tell me what u want and ill write the roblox script for u 📜",
+   "options": [
+    {
+     "name": "want",
+     "desc": "what should the script do? more detail = better script",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "kind",
+     "desc": "what kind of script (default: executor)",
+     "required": false,
+     "choices": [
+      "executor script (most ppl want this)",
+      "LocalScript (roblox studio)",
+      "Script / server side (roblox studio)",
+      "ModuleScript (roblox studio)"
+     ]
+    },
+    {
+     "name": "game",
+     "desc": "which game its for (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "private",
+     "desc": "only u can see it",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "pinterest",
+   "desc": "search pinterest for pfps, wallpapers, anything 📌",
+   "options": [
+    {
+     "name": "query",
+     "desc": "what to look for, like rukia pfp or matching pfps",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "pfp",
+   "desc": "find a pfp on pinterest for any vibe ✿",
+   "options": [
+    {
+     "name": "query",
+     "desc": "search anything — an anime, character or vibe (gojo, rukia, goth cat)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "banner",
+   "desc": "find a banner / header on pinterest for any vibe ✿",
+   "options": [
+    {
+     "name": "query",
+     "desc": "search anything — an anime, character or vibe (jjk, clouds, y2k)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "pfpbanner",
+   "desc": "a matching pfp + banner, a hex that matches + shop effects that go with it ✿",
+   "options": [
+    {
+     "name": "query",
+     "desc": "search anything both should match — anime, character or vibe (gojo, winter angel)",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "matchingpfp",
+   "desc": "find matching pfps for u + someone else ✿",
+   "options": [
+    {
+     "name": "query",
+     "desc": "search anything — an anime, character or vibe (jujutsu kaisen, naruto, cute)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "pairing",
+     "desc": "who the pair is for",
+     "required": false,
+     "choices": [
+      "girl x girl",
+      "girl x boy",
+      "boy x boy",
+      "best friends",
+      "any"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "osome",
+   "desc": "what flusterchan is doing rn: music, games, roblox, scripts + history 👀",
+   "options": [
+    {
+     "name": "share",
+     "desc": "(flusterchan only) turn sharing on or off",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "scriptsearch",
+   "desc": "search scriptblox, rscripts + robloxscripts for a script all at once 📜",
+   "options": [
+    {
+     "name": "query",
+     "desc": "the game or script, like blox fruits auto farm",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "site",
+     "desc": "just one site (default: all 3)",
+     "required": false,
+     "choices": [
+      "all 3 sites",
+      "scriptblox",
+      "rscripts",
+      "robloxscripts"
+     ]
+    },
+    {
+     "name": "keyless",
+     "desc": "only show scripts w no key system",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "tools calc",
+   "desc": "do math 🧮",
+   "options": [
+    {
+     "name": "math",
+     "desc": "like 2+2, (5*3)^2, sqrt(81), 15% of 200",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools weather",
+   "desc": "weather anywhere ☀️",
+   "options": [
+    {
+     "name": "place",
+     "desc": "a city or place",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools define",
+   "desc": "what does a word mean 📖",
+   "options": [
+    {
+     "name": "word",
+     "desc": "the word",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools wiki",
+   "desc": "search wikipedia 📚",
+   "options": [
+    {
+     "name": "search",
+     "desc": "what to look up",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools convert",
+   "desc": "convert money between currencies 💱",
+   "options": [
+    {
+     "name": "amount",
+     "desc": "how much",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "frm",
+     "desc": "from, like usd",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "to",
+     "desc": "to, like eur",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools qr",
+   "desc": "make a qr code 🔳",
+   "options": [
+    {
+     "name": "text",
+     "desc": "a link or any text",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools timestamp",
+   "desc": "make a discord timestamp that shows in everyones own time ⏰",
+   "options": [
+    {
+     "name": "when",
+     "desc": "like 2h 30m (from now) or 2026-12-25 18:00",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "utc_offset",
+     "desc": "ur timezone, like +8 or -5 (for exact dates)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools emoji",
+   "desc": "see an emoji big (admins can add it to this server too)",
+   "options": [
+    {
+     "name": "emoji",
+     "desc": "paste the emoji",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "add",
+     "desc": "add it to this server (needs manage expressions)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools roll",
+   "desc": "roll dice 🎲 (like 2d6+3)",
+   "options": [
+    {
+     "name": "dice",
+     "desc": "like d20, 2d6, 4d8+2 (default 1d6)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools pokemon",
+   "desc": "look up a pokemon",
+   "options": [
+    {
+     "name": "name",
+     "desc": "type to search",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools mc",
+   "desc": "check a minecraft server ⛏",
+   "options": [
+    {
+     "name": "address",
+     "desc": "like play.hypixel.net",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools password",
+   "desc": "make a strong random password 🔑 (only u see it)",
+   "options": [
+    {
+     "name": "length",
+     "desc": "how long (8-64)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "symbols",
+     "desc": "use symbols too",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools robux",
+   "desc": "robux after tax + how much its worth in devex 💸",
+   "options": [
+    {
+     "name": "amount",
+     "desc": "how many robux",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools obf",
+   "desc": "obfuscate ur roblox script w moonveil (w settings) ꓤ",
+   "options": [
+    {
+     "name": "file",
+     "desc": "optional: upload a .lua / .txt instead of pasting",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools minify",
+   "desc": "shrink ur roblox script w moonveil ✿",
+   "options": [
+    {
+     "name": "file",
+     "desc": "optional: upload a .lua / .txt instead of pasting",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "tools beautify",
+   "desc": "clean up + format ur roblox script w moonveil ✿",
+   "options": [
+    {
+     "name": "file",
+     "desc": "optional: upload a .lua / .txt instead of pasting",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "tools"
+  },
+  {
+   "name": "stalk user",
+   "desc": "dms u when a roblox user comes online, plays a game, goes offline or adds/removes friends",
+   "options": [
+    {
+     "name": "user",
+     "desc": "their roblox name (type to search)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "alerts",
+     "desc": "what to dm u about (default: everything)",
+     "required": false,
+     "choices": [
+      "everything",
+      "online + offline",
+      "games",
+      "friends"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": "stalk"
+  },
+  {
+   "name": "stalk game",
+   "desc": "dms u when a roblox game updates (good for knowing when scripts might break) 🛠",
+   "options": [
+    {
+     "name": "game",
+     "desc": "type to search, or paste the game link",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "stalk"
+  },
+  {
+   "name": "stalk group",
+   "desc": "dms u when a roblox group posts a new shout 📢",
+   "options": [
+    {
+     "name": "group",
+     "desc": "type to search",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": "stalk"
+  },
+  {
+   "name": "stalk list",
+   "desc": "what ur stalking rn (and stop any of them)",
+   "options": [],
+   "perms": null,
+   "group": "stalk"
+  },
+  {
+   "name": "stalk discord",
+   "desc": "get a dm when someone comes online, goes offline or changes their status 💌",
+   "options": [
+    {
+     "name": "user",
+     "desc": "who",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "alerts",
+     "desc": "what to dm u about (default: everything)",
+     "required": false,
+     "choices": [
+      "everything (status, custom status, games)",
+      "just online / idle / dnd / offline"
+     ]
+    }
+   ],
+   "perms": null,
+   "group": "stalk"
+  },
+  {
+   "name": "stalk me",
+   "desc": "who gets dms about u (stop any of them, or block all requests)",
+   "options": [],
+   "perms": null,
+   "group": "stalk"
+  },
+  {
+   "name": "Translate ♡",
+   "desc": "(right-click menu)",
+   "options": [],
+   "perms": null,
+   "group": "apps",
+   "ctx": true
+  },
+  {
+   "name": "Interact ♡",
+   "desc": "(right-click menu)",
+   "options": [],
+   "perms": null,
+   "group": "apps",
+   "ctx": true
+  },
+  {
+   "name": "Hug ♡",
+   "desc": "(right-click menu)",
+   "options": [],
+   "perms": null,
+   "group": "apps",
+   "ctx": true
+  },
+  {
+   "name": "Profile ♡",
+   "desc": "(right-click menu)",
+   "options": [],
+   "perms": null,
+   "group": "apps",
+   "ctx": true
+  },
+  {
+   "name": "Quote ♡",
+   "desc": "(right-click menu)",
+   "options": [],
+   "perms": null,
+   "group": "apps",
+   "ctx": true
+  },
+  {
+   "name": "Bookmark ♡",
+   "desc": "(right-click menu)",
+   "options": [],
+   "perms": null,
+   "group": "apps",
+   "ctx": true
+  }
+ ],
+ "actions": [
+  {
+   "name": "hug",
+   "desc": "hug someone ♡",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🫂"
+  },
+  {
+   "name": "kiss",
+   "desc": "kiss someone (or rukia…) 💋",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "💋"
+  },
+  {
+   "name": "cuddle",
+   "desc": "cuddle someone ♡",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🧸"
+  },
+  {
+   "name": "pat",
+   "desc": "headpats ✿",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🤍"
+  },
+  {
+   "name": "holdhands",
+   "desc": "hold someones hand ♡",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🤝"
+  },
+  {
+   "name": "dropkick",
+   "desc": "rukia style dropkick ✿",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "🦵"
+  },
+  {
+   "name": "slap",
+   "desc": "slap someone 💢",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "✋"
+  },
+  {
+   "name": "beatup",
+   "desc": "beat someone up 👊",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "👊"
+  },
+  {
+   "name": "poke",
+   "desc": "poke someone 👉",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "👉"
+  },
+  {
+   "name": "bite",
+   "desc": "bite someone >:3",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "🦷"
+  },
+  {
+   "name": "highfive",
+   "desc": "high five ✋",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "✋"
+  },
+  {
+   "name": "boop",
+   "desc": "boop someones nose 👉",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "👆"
+  },
+  {
+   "name": "tickle",
+   "desc": "tickle someone 🤭",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🤭"
+  },
+  {
+   "name": "nuzzle",
+   "desc": "nuzzle someone ♡",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🐾"
+  },
+  {
+   "name": "peck",
+   "desc": "a tiny kiss on the cheek 💗",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "💗"
+  },
+  {
+   "name": "carry",
+   "desc": "princess carry someone 👑",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "👑"
+  },
+  {
+   "name": "feed",
+   "desc": "feed someone 🍡",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🍡"
+  },
+  {
+   "name": "bonk",
+   "desc": "bonk someone 🔨",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "🔨"
+  },
+  {
+   "name": "punch",
+   "desc": "punch someone 💥",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "💥"
+  },
+  {
+   "name": "yeet",
+   "desc": "yeet someone 🌀",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "🌀"
+  },
+  {
+   "name": "baka",
+   "desc": "call someone a baka 💢",
+   "kind": "mean",
+   "nsfw": false,
+   "emoji": "💢"
+  },
+  {
+   "name": "blowkiss",
+   "desc": "blow someone a kiss 😘",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "😘"
+  },
+  {
+   "name": "handshake",
+   "desc": "shake someones hand 🤝",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "🤝"
+  },
+  {
+   "name": "nom",
+   "desc": "nom on someone 😋",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "😋"
+  },
+  {
+   "name": "wave",
+   "desc": "wave hi or bye 👋",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "👋"
+  },
+  {
+   "name": "cry",
+   "desc": "cry.. 😭",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😭"
+  },
+  {
+   "name": "blush",
+   "desc": "blush.. 😳",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😳"
+  },
+  {
+   "name": "pout",
+   "desc": "pout 😤",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😤"
+  },
+  {
+   "name": "stare",
+   "desc": "stare at someone 👀",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "👀"
+  },
+  {
+   "name": "wink",
+   "desc": "wink at someone 😉",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😉"
+  },
+  {
+   "name": "laugh",
+   "desc": "laugh 😂",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😂"
+  },
+  {
+   "name": "smile",
+   "desc": "smile 😊",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😊"
+  },
+  {
+   "name": "dance",
+   "desc": "dance 💃",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "💃"
+  },
+  {
+   "name": "sleep",
+   "desc": "go eepy 💤",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "💤"
+  },
+  {
+   "name": "think",
+   "desc": "think about something (or someone) 🤔",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🤔"
+  },
+  {
+   "name": "smug",
+   "desc": "be smug 😏",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😏"
+  },
+  {
+   "name": "clap",
+   "desc": "clap 👏",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "👏"
+  },
+  {
+   "name": "thumbsup",
+   "desc": "thumbs up 👍",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "👍"
+  },
+  {
+   "name": "salute",
+   "desc": "salute 🫡",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🫡"
+  },
+  {
+   "name": "shrug",
+   "desc": "shrug 🤷",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🤷"
+  },
+  {
+   "name": "facepalm",
+   "desc": "facepalm 🤦",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🤦"
+  },
+  {
+   "name": "teehee",
+   "desc": "teehee 🤭",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🤭"
+  },
+  {
+   "name": "bleh",
+   "desc": "stick ur tongue out 😛",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😛"
+  },
+  {
+   "name": "nya",
+   "desc": "nya~ 🐱",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🐱"
+  },
+  {
+   "name": "angry",
+   "desc": "be mad 😠",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😠"
+  },
+  {
+   "name": "shocked",
+   "desc": "be shocked 😱",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "😱"
+  },
+  {
+   "name": "run",
+   "desc": "run away 🏃",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🏃"
+  },
+  {
+   "name": "lurk",
+   "desc": "lurk 👀",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🫣"
+  },
+  {
+   "name": "sip",
+   "desc": "sip tea 🍵",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🍵"
+  },
+  {
+   "name": "yawn",
+   "desc": "yawn 🥱",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🥱"
+  },
+  {
+   "name": "happy",
+   "desc": "be happy ✨",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "✨"
+  },
+  {
+   "name": "tableflip",
+   "desc": "flip a table ┻━┻",
+   "kind": "mood",
+   "nsfw": false,
+   "emoji": "🪑"
+  },
+  {
+   "name": "lay",
+   "desc": "rest ur head on someones lap",
+   "kind": "cute",
+   "nsfw": false,
+   "emoji": "😌"
+  }
+ ],
+ "modes": {
+  "normal": {
+   "emoji": "🌙",
+   "desc": "just me, how i always am"
+  },
+  "flirty": {
+   "emoji": "💗",
+   "desc": "i flirt back n play along~"
+  },
+  "nurture": {
+   "emoji": "🤍",
+   "desc": "soft caring mommy mode, i take care of u"
+  },
+  "tsundere": {
+   "emoji": "😤",
+   "desc": "extra tsundere. i dont care about u (i do)"
+  }
+ },
+ "botlog": [
+  {
+   "v": "3.9",
+   "lines": [
+    "- app stuff (interact, dms, /mode) gets its own update log now, dmed to ppl who added me to their account. they can press stop these"
+   ]
+  },
+  {
+   "v": "3.8",
+   "lines": [
+    "- new **/mode**: flirty, nurture (soft mommy mode), tsundere or normal. it only changes how i am w u",
+    "- in a mode i actually talk back in dms (n when u ping me) instead of the same few lines",
+    "- kissing / hugging / cuddling me matches ur mode now",
+    "- if u go quiet in dms while ur in a mode i get mad n dm u about it every 2 min (up to 5 times)"
+   ]
+  },
+  {
+   "v": "3.7",
+   "lines": [
+    "- bot updates go in their own private channel now (ruki-updates), only mods n admins can see it",
+    "- when i join a server i make that channel by myself",
+    "- if i dont have admin i ask for it w a button",
+    "- adding me from my profile actually adds me to ur server now (it only added the commands before)"
+   ]
+  },
+  {
+   "v": "3.6",
+   "lines": [
+    "- script updates get posted within a couple minutes now instead of 10"
+   ]
+  },
+  {
+   "v": "3.5",
+   "lines": [
+    "- fixed the copy and update log buttons on script posts saying \"didnt respond in time\" — they work again, even on old posts",
+    "- new script versions post themselves in the update log channel now, with whats new, the game its for and a play button",
+    "- script posts show what game the script is for (or that it works in any game) with a play button",
+    "- /scriptinfo can set the game for a script (paste the link, the place id, the name, or any)",
+    "- /addlog posts in the update log channel by itself if u dont pick a channel",
+    "- fixed /scriptinfo sometimes saying didnt respond",
+    "- fixed songs changing after like 30 seconds — soundcloud only gives a 30 sec preview of some songs, so i pick a full version instead, and tell u if theres only a preview",
+    "- if a song cuts out halfway it picks back up where it stopped instead of skipping to the next one",
+    "- bot updates post themselves in the mod log channel"
+   ]
+  },
+  {
+   "v": "3.4",
+   "lines": [
+    "- /roblox /tools and /stalk are real commands now — u pick what u want right in the command (like a dropdown) instead of sending a menu msg first",
+    "- /user /game /group live under /roblox now (/roblox user, /roblox game, /roblox group), robux too",
+    "- /pfp finds a pfp on pinterest — search any anime, character or vibe (it suggests ideas too). seeing someones discord pfp + banner moved to /userinfo",
+    "- /banner finds a matching banner / header",
+    "- /pfpbanner gives u a matching pfp + banner set, profile colours (primary + secondary) + a gradient name/role palette pulled from the pfp + discord shop effects that fit (every collection, new + old)",
+    "- /matchingpfp finds matching pfps for u + someone — search any anime / character / vibe, w a girlxgirl / girlxboy / boyxboy / besties setting",
+    "- gifs actually match the action now (kiss gives a kiss, lapsit a lapsit) — theyre pulled from a proper anime gif source instead of random memes",
+    "- music actually makes sound now — discords new voice encryption was making me play to total silence, thats fixed. searches try youtube then soundcloud (and skip the songs soundcloud locked)",
+    "- if a song cant load i tell u instead of acting like its playing, and a youtube song that gets blocked plays from soundcloud instead",
+    "- way lighter on memory (~70mb less) so i stay smooth while music plays",
+    "- /music play takes spotify, apple music + deezer links now — songs, albums and playlists (up to 100 songs). i find each song on youtube or soundcloud",
+    "- music sounds way clearer now and doesnt speed up anymore after a lag or on loop",
+    "- searching a song gets the real one instead of a slowed / remix version",
+    "- playlists dont fall apart when soundcloud hiccups anymore, and the next song loads while one plays so theres no gap",
+    "- the music panel is a live player now — a progress bar that moves, ⏮ restart, ⏪ 10s, ⏩ 10s / 30s buttons, and /music seek to jump to any time (like 1:30 or +20)",
+    "- /honeypot: pick a channel and i turn it into a trap — i set its perms up, and anyone who posts there gets kicked or banned (spam bots fall for it every time)",
+    "- /perms: lock a whole category or just some of its channels — open, low (no pics / links), medium (read only) or high (hidden, mods only)",
+    "- /warn: warn someone (they get a dm), /warn them w no reason to see or clear their warnings",
+    "- /ban can be for a set time now (like 7d), i unban them myself when its up",
+    "- every mod action dms the person now — what happened, why and for how long. if the reason looks unfair i tell them sorry",
+    "- /music history shows the last songs that played in the server, and u can pick one to play it again",
+    "- /music top shows anyones most played songs like a leaderboard — every song i play u counts (loops too) + what u play on spotify. u can turn it off for urself there",
+    "- /rps vs me moved into /play rps, and /reminders is just /remind w nothing filled in",
+    "- /stalk works again — roblox was blocking the host for asking too much, so it goes thru a backup now (all the roblox cmds do)"
+   ]
+  }
+ ]
+}
