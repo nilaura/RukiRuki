@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RukiRuki · your little snow spirit ❄</title>
+<meta name="description" content="RukiRuki: a cute Discord bot and Roblox scripts by flusterchan. Chat translation, music, modes, 50+ interactions and more.">
+<meta property="og:title" content="RukiRuki ❄">
+<meta property="og:description" content="a cute discord bot + roblox scripts by flusterchan™">
+<meta property="og:image" content="https://raw.githubusercontent.com/nilaura/RukiRuki/main/icons/icon.png">
+<meta name="theme-color" content="#9fd3ff">
+<link rel="icon" href="https://raw.githubusercontent.com/nilaura/RukiRuki/main/icons/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<div class="bgart" style="--o:.32"><img data-flip="bankai_bg,37,11" alt=""></div>
+<canvas id="snow"></canvas>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="https://raw.githubusercontent.com/nilaura/RukiRuki/main/icons/icon.png" alt="">RukiRuki</a>
+  <div class="links">
+    <a href="#bot">Bot</a><a href="#modes-sec">Modes</a><a href="#scripts">Scripts</a><a href="docs.html">Docs</a><a data-support target="_blank" rel="noopener">Discord</a>
+  </div>
+  <button class="burger" aria-label="menu">☰</button>
+  <a class="btn main sm" data-add target="_blank" rel="noopener">Add to Discord</a>
+</div></nav>
+
+<main class="wrap">
+  <header class="hero">
+    <div>
+      <span class="pill"><b data-n="version">v3.9</b> modes are here, flirt with rukia ♡</span>
+      <h1>your little<br><span class="grad">snow spirit</span> ❄</h1>
+      <p class="lead">RukiRuki is a cute Discord bot and a set of Roblox scripts by flusterchan™. Translate any chat, play music, pick a mode for how Rukia treats you, and way more.</p>
+      <div class="row">
+        <a class="btn main" data-add target="_blank" rel="noopener">✦ Add to Discord</a>
+        <a class="btn" href="#scripts">Get the script</a>
+        <a class="btn" href="docs.html">Read the docs →</a>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="glow"></div>
+      <div class="art"><img data-flip="bankai_splash,38,16" alt="Rukia bankai"><span class="tag">❄ dance, sode no shirayuki</span></div>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat rv"><b data-n="cmds">160+</b><span>commands</span></div>
+    <div class="stat rv"><b data-n="actions">50+</b><span>interactions</span></div>
+    <div class="stat rv"><b data-n="modes">4</b><span>modes</span></div>
+    <div class="stat rv"><b>free</b><span>forever, no premium</span></div>
+  </div>
+
+  <section id="bot">
+    <span class="kicker">the bot</span>
+    <h2>everything ur server needs, <span class="grad">but cuter</span></h2>
+    <p class="sub">Add her to a server or to your own account. Most commands work anywhere, even in DMs.</p>
+    <div class="grid">
+      <div class="card rv"><div class="ico">💗</div><h3>Modes</h3><p>Set <code>/mode</code> to flirty, nurture or tsundere and she talks to you that way in DMs. Go quiet and she gets mad.</p></div>
+      <div class="card rv"><div class="ico">🫂</div><h3>50+ interactions</h3><p>Hug, kiss, cuddle, dropkick… with counters, leaderboards and "do it back" buttons.</p></div>
+      <div class="card rv"><div class="ico">🎵</div><h3>Music</h3><p>Queue songs in voice chat with <code>/music</code>, loop, skip and see what's playing.</p></div>
+      <div class="card rv"><div class="ico">🌐</div><h3>Auto translate</h3><p>Messages in other languages get an English reply, or use <code>/translate</code> anytime.</p></div>
+      <div class="card rv"><div class="ico">🌸</div><h3>Pfps &amp; banners</h3><p>Matching pfps, banners, waifus and character cards for Genshin, HSR and ZZZ.</p></div>
+      <div class="card rv"><div class="ico">🛡</div><h3>Server tools</h3><p>Moderation, giveaways, a spam-bot honeypot, birthdays, reminders and a private updates channel.</p></div>
+    </div>
+  </section>
+
+  <section id="modes-sec">
+    <span class="kicker">/mode</span>
+    <h2>pick how <span class="grad">rukia</span> treats u</h2>
+    <p class="sub">It only changes how she is with you. DM her or ping her and she answers in that mode.</p>
+    <div class="grid four" id="modes"></div>
+  </section>
+
+  <section id="scripts">
+    <div class="show rv">
+      <div>
+        <span class="kicker">roblox script</span>
+        <h2>Ruki<span class="grad">Translate</span> <span class="muted" style="font-size:.5em" data-n="rtv"></span></h2>
+        <p class="muted">A snowy chat translator for Roblox with bankai Rukia everywhere.</p>
+        <ul>
+          <li>Everything you type gets sent in any language, with a live preview</li>
+          <li>Everyone else's messages get translated right next to them</li>
+          <li>Configs that save and load by themselves, plus a command bar</li>
+          <li>Works in any game, on PC and mobile</li>
+        </ul>
+        <a class="btn" href="https://github.com/nilaura/RukiRuki" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <div>
+        <div class="codebox">
+          <div class="top"><span>paste in ur executor</span><button class="btn sm" data-copy="#ls">copy</button></div>
+          <pre id="ls" data-loadstring></pre>
+        </div>
+        <div class="log" id="rtlog"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="kicker">changelog</span>
+    <h2>whats <span class="grad">new</span></h2>
+    <div class="log" id="botlog"></div>
+  </section>
+
+  <section>
+    <div class="cta rv">
+      <h2>come say hi to <span class="grad">rukia</span> ♡</h2>
+      <p class="muted">free, cute, and always getting new stuff</p>
+      <div class="row">
+        <a class="btn main" data-add target="_blank" rel="noopener">✦ Add to Discord</a>
+        <a class="btn" data-support target="_blank" rel="noopener">Join the server</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>❄ RukiRuki · made with love by <b>flusterchan™</b></span>
+  <span><a href="docs.html">Docs</a> · <a href="https://github.com/nilaura/RukiRuki" target="_blank" rel="noopener">GitHub</a> · <a data-support target="_blank" rel="noopener">Discord</a></span>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
