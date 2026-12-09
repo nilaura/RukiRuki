@@ -1,5 +1,6 @@
 {
- "version": "3.9",
+ "version": "4.0",
+ "bot_t": 1796788631,
  "commands": [
   {
    "name": "script",
@@ -82,7 +83,7 @@
    "group": null
   },
   {
-   "name": "addlog",
+   "name": "owner addlog",
    "desc": "paste an update log for a script (owner)",
    "options": [
     {
@@ -101,10 +102,10 @@
    "perms": [
     "administrator"
    ],
-   "group": null
+   "group": "owner"
   },
   {
-   "name": "removelog",
+   "name": "owner removelog",
    "desc": "delete a pasted update log (owner)",
    "options": [
     {
@@ -123,10 +124,10 @@
    "perms": [
     "administrator"
    ],
-   "group": null
+   "group": "owner"
   },
   {
-   "name": "scriptinfo",
+   "name": "owner scriptinfo",
    "desc": "change what a script says it does (owner)",
    "options": [
     {
@@ -139,7 +140,149 @@
    "perms": [
     "administrator"
    ],
-   "group": null
+   "group": "owner"
+  },
+  {
+   "name": "owner game push",
+   "desc": "add a script to rukiloader or update one (send its .txt card)",
+   "options": [
+    {
+     "name": "file",
+     "desc": "the .txt card i give u (name, game, loadstring, version, about, features, changes)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "pic1",
+     "desc": "a pic of what it does (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "pic2",
+     "desc": "another pic (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "pic3",
+     "desc": "another pic (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "pic4",
+     "desc": "another pic (optional)",
+     "required": false,
+     "choices": []
+    },
+    {
+     "name": "quiet",
+     "desc": "dont post it in the channels (default: it posts)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": "owner"
+  },
+  {
+   "name": "owner game status",
+   "desc": "say if a script is working, updating, testing or patched",
+   "options": [
+    {
+     "name": "game",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "status",
+     "desc": "how its doing",
+     "required": true,
+     "choices": [
+      "🟢 working",
+      "🟡 updating",
+      "🔵 testing",
+      "🔴 patched"
+     ]
+    },
+    {
+     "name": "note",
+     "desc": "a short note (optional, like 'back tomorrow')",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": "owner"
+  },
+  {
+   "name": "owner game remove",
+   "desc": "take a script out of rukiloader",
+   "options": [
+    {
+     "name": "game",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": "owner"
+  },
+  {
+   "name": "owner showcase add",
+   "desc": "add youtube showcases to the site + the showcases channel",
+   "options": [
+    {
+     "name": "links",
+     "desc": "one or more youtube links (spaces or commas between them)",
+     "required": true,
+     "choices": []
+    },
+    {
+     "name": "script",
+     "desc": "which script its for (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": "owner"
+  },
+  {
+   "name": "owner showcase remove",
+   "desc": "take a showcase off the site",
+   "options": [
+    {
+     "name": "video",
+     "desc": "which one",
+     "required": true,
+     "choices": []
+    }
+   ],
+   "perms": [
+    "administrator"
+   ],
+   "group": "owner"
+  },
+  {
+   "name": "owner sitekey",
+   "desc": "a new key for the owner tab on the website (the old one stops working)",
+   "options": [],
+   "perms": [
+    "administrator"
+   ],
+   "group": "owner"
   },
   {
    "name": "translate",
@@ -1820,54 +1963,8 @@
    "group": "giveaway"
   },
   {
-   "name": "editbotprofile",
-   "desc": "give rukia her own name, pfp, banner, color + bio in this server ✿",
-   "options": [
-    {
-     "name": "name",
-     "desc": "what i should be called here",
-     "required": false,
-     "choices": []
-    },
-    {
-     "name": "pfp",
-     "desc": "my pfp in this server",
-     "required": false,
-     "choices": []
-    },
-    {
-     "name": "banner",
-     "desc": "my banner in this server",
-     "required": false,
-     "choices": []
-    },
-    {
-     "name": "color",
-     "desc": "my color here, like ffaad0",
-     "required": false,
-     "choices": []
-    },
-    {
-     "name": "description",
-     "desc": "my about me in this server",
-     "required": false,
-     "choices": []
-    },
-    {
-     "name": "reset",
-     "desc": "go back to normal rukia",
-     "required": false,
-     "choices": []
-    }
-   ],
-   "perms": [
-    "manage_guild"
-   ],
-   "group": null
-  },
-  {
    "name": "persona",
-   "desc": "same as /editbotprofile: rukias name, pfp, banner, color + bio here ✿",
+   "desc": "give rukia her own name, pfp, banner, color + bio in this server ✿",
    "options": [
     {
      "name": "name",
@@ -2427,6 +2524,34 @@
     {
      "name": "keyless",
      "desc": "only show scripts w no key system",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "loadstring",
+   "desc": "get rukiloader, one script for every game ruki has ❄",
+   "options": [
+    {
+     "name": "script",
+     "desc": "just one script instead (optional)",
+     "required": false,
+     "choices": []
+    }
+   ],
+   "perms": null,
+   "group": null
+  },
+  {
+   "name": "games",
+   "desc": "every game ruki has scripts for (+ if theyre working rn) 🎮",
+   "options": [
+    {
+     "name": "game",
+     "desc": "see one game (optional)",
      "required": false,
      "choices": []
     }
@@ -3220,6 +3345,17 @@
  },
  "botlog": [
   {
+   "v": "4.0",
+   "lines": [
+    "- new **/loadstring**: rukiloader, one script that checks what game ur in n loads the right script by itself",
+    "- new **/games**: every game ruki has scripts for + if theyre working, updating or patched rn",
+    "- ruki made a **scripts** channel n a **showcases** channel, she keeps them up to date by herself",
+    "- the website talks to ruki now: live status, game list, showcases, n recommendations go straight to flusterchan",
+    "- flusterchan stuff moved into **/owner** (addlog, removelog, scriptinfo + the new game n showcase stuff)",
+    "- /editbotprofile was the same as /persona so its just /persona now"
+   ]
+  },
+  {
    "v": "3.9",
    "lines": [
     "- app stuff (interact, dms, /mode) gets its own update log now, dmed to ppl who added me to their account. they can press stop these"
@@ -3261,35 +3397,6 @@
     "- fixed songs changing after like 30 seconds — soundcloud only gives a 30 sec preview of some songs, so i pick a full version instead, and tell u if theres only a preview",
     "- if a song cuts out halfway it picks back up where it stopped instead of skipping to the next one",
     "- bot updates post themselves in the mod log channel"
-   ]
-  },
-  {
-   "v": "3.4",
-   "lines": [
-    "- /roblox /tools and /stalk are real commands now — u pick what u want right in the command (like a dropdown) instead of sending a menu msg first",
-    "- /user /game /group live under /roblox now (/roblox user, /roblox game, /roblox group), robux too",
-    "- /pfp finds a pfp on pinterest — search any anime, character or vibe (it suggests ideas too). seeing someones discord pfp + banner moved to /userinfo",
-    "- /banner finds a matching banner / header",
-    "- /pfpbanner gives u a matching pfp + banner set, profile colours (primary + secondary) + a gradient name/role palette pulled from the pfp + discord shop effects that fit (every collection, new + old)",
-    "- /matchingpfp finds matching pfps for u + someone — search any anime / character / vibe, w a girlxgirl / girlxboy / boyxboy / besties setting",
-    "- gifs actually match the action now (kiss gives a kiss, lapsit a lapsit) — theyre pulled from a proper anime gif source instead of random memes",
-    "- music actually makes sound now — discords new voice encryption was making me play to total silence, thats fixed. searches try youtube then soundcloud (and skip the songs soundcloud locked)",
-    "- if a song cant load i tell u instead of acting like its playing, and a youtube song that gets blocked plays from soundcloud instead",
-    "- way lighter on memory (~70mb less) so i stay smooth while music plays",
-    "- /music play takes spotify, apple music + deezer links now — songs, albums and playlists (up to 100 songs). i find each song on youtube or soundcloud",
-    "- music sounds way clearer now and doesnt speed up anymore after a lag or on loop",
-    "- searching a song gets the real one instead of a slowed / remix version",
-    "- playlists dont fall apart when soundcloud hiccups anymore, and the next song loads while one plays so theres no gap",
-    "- the music panel is a live player now — a progress bar that moves, ⏮ restart, ⏪ 10s, ⏩ 10s / 30s buttons, and /music seek to jump to any time (like 1:30 or +20)",
-    "- /honeypot: pick a channel and i turn it into a trap — i set its perms up, and anyone who posts there gets kicked or banned (spam bots fall for it every time)",
-    "- /perms: lock a whole category or just some of its channels — open, low (no pics / links), medium (read only) or high (hidden, mods only)",
-    "- /warn: warn someone (they get a dm), /warn them w no reason to see or clear their warnings",
-    "- /ban can be for a set time now (like 7d), i unban them myself when its up",
-    "- every mod action dms the person now — what happened, why and for how long. if the reason looks unfair i tell them sorry",
-    "- /music history shows the last songs that played in the server, and u can pick one to play it again",
-    "- /music top shows anyones most played songs like a leaderboard — every song i play u counts (loops too) + what u play on spotify. u can turn it off for urself there",
-    "- /rps vs me moved into /play rps, and /reminders is just /remind w nothing filled in",
-    "- /stalk works again — roblox was blocking the host for asking too much, so it goes thru a backup now (all the roblox cmds do)"
    ]
   }
  ]

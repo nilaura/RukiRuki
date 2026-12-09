@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "updated": 1796788765,
+ "site": "https://nilaura.github.io/RukiRuki/",
+ "discord": "https://discord.com/invite/XjuznVzQ6p",
+ "loader": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/nilaura/RukiRuki/main/RukiLoader.luau\"))()",
+ "universal": [
+  {
+   "id": "rukitranslate",
+   "added": 1796773743,
+   "status": "working",
+   "pics": [],
+   "log": [
+    {
+     "v": "2.5",
+     "t": 1796773743,
+     "lines": [
+      "fixed ur config not loading when u run the script, the config u save or load is the one that loads next time now",
+      "turning auto save off stays off now",
+      "reset to defaults stays reset now instead of coming back next time",
+      "if ur autoload config gets deleted it goes back to default instead of nothing",
+      "messages that are just numbers or symbols dont get translated anymore",
+      "translating breaks less when lots of ppl are chatting",
+      "if u send 2 messages fast they go out in the right order now",
+      "runs smoother when ur in a server for a long time",
+      "lowering messages kept in logs clears the old ones right away",
+      "changing a setting right before u rejoin doesnt get lost anymore"
+     ]
+    }
+   ],
+   "name": "RukiTranslate",
+   "load": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/nilaura/RukiRuki/main/RukiTranslate.luau\"))()",
+   "version": "2.5",
+   "about": "translates roblox chat both ways. u type in ur language n it sends in theirs, n everyone elses messages show up in urs",
+   "features": [
+    "translates what u send into any language, right in the real roblox chat bar",
+    "translates other ppl into ur language (next to their message, in logs or as notis)",
+    "menu mode or a lil command bar, n a floating button on mobile",
+    "configs save n load by themselves",
+    "works in every game, old chat n new chat"
+   ],
+   "changes": [
+    "fixed ur config not loading when u run the script, the config u save or load is the one that loads next time now",
+    "turning auto save off stays off now",
+    "reset to defaults stays reset now instead of coming back next time",
+    "if ur autoload config gets deleted it goes back to default instead of nothing",
+    "messages that are just numbers or symbols dont get translated anymore",
+    "translating breaks less when lots of ppl are chatting",
+    "if u send 2 messages fast they go out in the right order now",
+    "runs smoother when ur in a server for a long time",
+    "lowering messages kept in logs clears the old ones right away",
+    "changing a setting right before u rejoin doesnt get lost anymore"
+   ],
+   "updated": 1796773743
+  }
+ ],
+ "games": []
+}

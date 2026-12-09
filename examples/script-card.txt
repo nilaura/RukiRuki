@@ -1,0 +1,22 @@
+# rukiloader script card ✦ fill it in, then /owner game push (attach this file + pics) or paste it in the owner corner on the site
+# a must: name + loadstring. no game line = works in every game (universal)
+# same name or same game as one thats already there = it updates that one instead of making a new one
+# optional lines: status (working, updating, testing, patched) · places (extra place ids, comma between) · note (a lil warning under it)
+# lines that start with # get skipped, keep them at the top tho
+
+name: Blox Fruits
+game: https://www.roblox.com/games/2753915549/Blox-Fruits
+version: 1.0
+status: working
+loadstring: loadstring(game:HttpGet("https://raw.githubusercontent.com/nilaura/RukiRuki/main/scripts/BloxFruits.luau"))()
+
+about:
+auto farms levels n bosses for u, works on mobile too
+
+features:
+- auto farm level
+- auto boss
+- fruit notifier
+
+changes:
+- first release

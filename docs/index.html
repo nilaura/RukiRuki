@@ -2,123 +2,247 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RukiRuki · your little snow spirit ❄</title>
-<meta name="description" content="RukiRuki: a cute Discord bot and Roblox scripts by flusterchan. Chat translation, music, modes, 50+ interactions and more.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RukiRuki ❄ your little snow spirit</title>
+<meta name="description" content="Rukia is a cute Discord bot and RukiLoader is one loadstring for every Roblox game flusterchan makes scripts for. Free, forever.">
 <meta property="og:title" content="RukiRuki ❄">
-<meta property="og:description" content="a cute discord bot + roblox scripts by flusterchan™">
+<meta property="og:description" content="A cute Discord bot + Roblox scripts by flusterchan™">
 <meta property="og:image" content="https://raw.githubusercontent.com/nilaura/RukiRuki/main/icons/icon.png">
 <meta name="theme-color" content="#9fd3ff">
-<link rel="icon" href="https://raw.githubusercontent.com/nilaura/RukiRuki/main/icons/icon.png">
+<link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://rukiruki.apps.bot-hosting.cloud">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="home">
-<div class="bgart" style="--o:.32"><img data-flip="bankai_bg,37,11" alt=""></div>
-<canvas id="snow"></canvas>
+<body>
+<video class="bgvid" autoplay muted loop playsinline preload="auto" poster="assets/bg.jpg" aria-hidden="true"><source src="assets/bg.mp4" type="video/mp4"></video>
+<div class="bgfade"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
 
-<nav class="nav"><div class="wrap">
-  <a class="brand" href="./"><img src="https://raw.githubusercontent.com/nilaura/RukiRuki/main/icons/icon.png" alt="">RukiRuki</a>
-  <div class="links">
-    <a href="#bot">Bot</a><a href="#modes-sec">Modes</a><a href="#scripts">Scripts</a><a href="docs.html">Docs</a><a data-support target="_blank" rel="noopener">Discord</a>
-  </div>
-  <button class="burger" aria-label="menu">☰</button>
-  <a class="btn main sm" data-add target="_blank" rel="noopener">Add to Discord</a>
-</div></nav>
-
-<main class="wrap">
-  <header class="hero">
-    <div>
-      <span class="pill"><b data-n="version">v3.9</b> modes are here, flirt with rukia ♡</span>
-      <h1>your little<br><span class="grad">snow spirit</span> ❄</h1>
-      <p class="lead">RukiRuki is a cute Discord bot and a set of Roblox scripts by flusterchan™. Translate any chat, play music, pick a mode for how Rukia treats you, and way more.</p>
-      <div class="row">
-        <a class="btn main" data-add target="_blank" rel="noopener">✦ Add to Discord</a>
-        <a class="btn" href="#scripts">Get the script</a>
-        <a class="btn" href="docs.html">Read the docs →</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#/"><img src="assets/icon.webp" alt="" width="36" height="36">RukiRuki</a>
+  <nav class="tabs" id="tabs">
+    <span class="ind"></span>
+    <a href="#/" data-tab="home">Home</a><a href="#/games" data-tab="games">Games</a><a href="#/showcases" data-tab="showcases">Showcases</a><a href="#/commands" data-tab="commands">Commands</a><a href="#/updates" data-tab="updates">Updates</a><a href="#/recommend" data-tab="recommend">Recommend</a>
+  </nav>
+  <div class="right">
+    <span class="status" id="status" title="is the bot awake?"><span class="dot"></span><span class="txt">checking…</span></span>
+    <button class="icon-btn" id="soundBtn" title="sounds" aria-label="toggle sounds">🔔</button>
+    <div class="addwrap">
+      <button class="btn main sm" id="addBtn">✦ <span>Add Rukia</span></button>
+      <div class="menu" id="addMenu">
+        <a data-add="server" target="_blank" rel="noopener"><span class="em">🏠</span><span><b>Add to a server</b><small>Music, mod tools, games, the whole thing</small></span></a>
+        <a data-add="dm" target="_blank" rel="noopener"><span class="em">💌</span><span><b>Add to your DMs</b><small>Use her anywhere, even in servers she isn't in</small></span></a>
       </div>
     </div>
-    <div style="position:relative">
-      <div class="glow"></div>
-      <div class="art"><img data-flip="bankai_splash,38,16" alt="Rukia bankai"><span class="tag">❄ dance, sode no shirayuki</span></div>
+  </div>
+</div></header>
+
+<main class="wrap" id="app">
+
+<!-- HOME -->
+<section class="view" data-view="home">
+  <div class="hero">
+    <div>
+      <span class="pill"><b data-n="version">v4.0</b> RukiLoader is here, one script for every game</span>
+      <h1>Rukia, your little<br><em>snow spirit</em> ❄</h1>
+      <p class="lead">A Discord bot and a growing pile of Roblox scripts, all made by flusterchan. She translates chat, plays music, keeps your server tidy, and gets a little clingy if you give her a <code>/mode</code> ♡</p>
+      <div class="row">
+        <a class="btn main" data-add="server" target="_blank" rel="noopener">🏠 Add to server</a>
+        <a class="btn" data-add="dm" target="_blank" rel="noopener">💌 Add to DMs</a>
+        <a class="btn" href="#/games">Get the script →</a>
+      </div>
+      <div class="since">
+        <span class="chip">🤖 bot updated <b data-ago="bot">…</b></span>
+        <span class="chip">❄ scripts updated <b data-ago="scripts">…</b></span>
+      </div>
     </div>
-  </header>
+    <div class="art">
+      <div class="glow"></div>
+      <div class="frame" id="heroFrame" title="click me">
+        <video autoplay muted loop playsinline preload="auto" poster="assets/splash.jpg"><source src="assets/splash.mp4" type="video/mp4"></video>
+        <span class="cap">❄ dance, sode no shirayuki</span>
+      </div>
+      <span class="float a">🎮 <span data-n="games">…</span> · ❄ free</span>
+      <span class="float b">♡ made by flusterchan™</span>
+    </div>
+  </div>
 
   <div class="stats">
-    <div class="stat rv"><b data-n="cmds">160+</b><span>commands</span></div>
-    <div class="stat rv"><b data-n="actions">50+</b><span>interactions</span></div>
-    <div class="stat rv"><b data-n="modes">4</b><span>modes</span></div>
-    <div class="stat rv"><b>free</b><span>forever, no premium</span></div>
+    <div class="stat rv"><b data-n="cmds">150+</b><span>commands</span></div>
+    <div class="stat rv"><b data-n="actions">50+</b><span>ways to annoy your friends</span></div>
+    <div class="stat rv"><b data-n="servers">…</b><span>servers she's in</span></div>
+    <div class="stat rv"><b>$0</b><span>forever. no premium, ever</span></div>
   </div>
 
-  <section id="bot">
-    <span class="kicker">the bot</span>
-    <h2>everything ur server needs, <span class="grad">but cuter</span></h2>
-    <p class="sub">Add her to a server or to your own account. Most commands work anywhere, even in DMs.</p>
-    <div class="grid">
-      <div class="card rv"><div class="ico">💗</div><h3>Modes</h3><p>Set <code>/mode</code> to flirty, nurture or tsundere and she talks to you that way in DMs. Go quiet and she gets mad.</p></div>
-      <div class="card rv"><div class="ico">🫂</div><h3>50+ interactions</h3><p>Hug, kiss, cuddle, dropkick… with counters, leaderboards and "do it back" buttons.</p></div>
-      <div class="card rv"><div class="ico">🎵</div><h3>Music</h3><p>Queue songs in voice chat with <code>/music</code>, loop, skip and see what's playing.</p></div>
-      <div class="card rv"><div class="ico">🌐</div><h3>Auto translate</h3><p>Messages in other languages get an English reply, or use <code>/translate</code> anytime.</p></div>
-      <div class="card rv"><div class="ico">🌸</div><h3>Pfps &amp; banners</h3><p>Matching pfps, banners, waifus and character cards for Genshin, HSR and ZZZ.</p></div>
-      <div class="card rv"><div class="ico">🛡</div><h3>Server tools</h3><p>Moderation, giveaways, a spam-bot honeypot, birthdays, reminders and a private updates channel.</p></div>
+  <section class="block">
+    <span class="kicker">✿ what she does</span>
+    <h2>Everything your server needs, <span class="grad">but cuter</span></h2>
+    <p class="sub">Add her to a server, or to your own account so her commands follow you everywhere. Most stuff works in DMs too.</p>
+    <div class="grid" style="margin-top:28px">
+      <div class="card rv"><div class="ico">🎮</div><h3>RukiLoader</h3><p>One loadstring for every game. It checks where you are and loads the right script by itself.</p></div>
+      <div class="card rv"><div class="ico">🌐</div><h3>Translate anything</h3><p>RukiTranslate turns Roblox chat into any language, both ways. Works in every single game.</p></div>
+      <div class="card rv"><div class="ico">💗</div><h3>Modes</h3><p>Flirty, nurture or tsundere. She talks to you differently in DMs, and pouts if you leave her on read.</p></div>
+      <div class="card rv"><div class="ico">🎵</div><h3>Music</h3><p>Queue songs in voice chat with <code>/music</code>. Skip, loop, see what's playing, the usual.</p></div>
+      <div class="card rv"><div class="ico">🫂</div><h3>50+ interactions</h3><p>Hug, kiss, cuddle, dropkick. Everything gets counted, so yes, there's a leaderboard.</p></div>
+      <div class="card rv"><div class="ico">🛡</div><h3>Server stuff</h3><p>Moderation, giveaways, birthdays, a honeypot for spam bots and a private updates channel.</p></div>
     </div>
   </section>
 
-  <section id="modes-sec">
-    <span class="kicker">/mode</span>
-    <h2>pick how <span class="grad">rukia</span> treats u</h2>
+  <section class="block">
+    <span class="kicker">💗 /mode</span>
+    <h2>Pick how <span class="grad">Rukia</span> treats you</h2>
     <p class="sub">It only changes how she is with you. DM her or ping her and she answers in that mode.</p>
-    <div class="grid four" id="modes"></div>
+    <div class="grid four" id="modes" style="margin-top:28px"></div>
   </section>
 
-  <section id="scripts">
-    <div class="show rv">
+  <section class="block">
+    <div class="loader rv">
       <div>
-        <span class="kicker">roblox script</span>
-        <h2>Ruki<span class="grad">Translate</span> <span class="muted" style="font-size:.5em" data-n="rtv"></span></h2>
-        <p class="muted">A snowy chat translator for Roblox with bankai Rukia everywhere.</p>
-        <ul>
-          <li>Everything you type gets sent in any language, with a live preview</li>
-          <li>Everyone else's messages get translated right next to them</li>
-          <li>Configs that save and load by themselves, plus a command bar</li>
-          <li>Works in any game, on PC and mobile</li>
-        </ul>
-        <a class="btn" href="https://github.com/nilaura/RukiRuki" target="_blank" rel="noopener">GitHub ↗</a>
+        <span class="kicker">❄ RukiLoader</span>
+        <h2>One script. <span class="grad">Every game.</span></h2>
+        <p class="muted">Paste it once, in any game. If Rukia has a script for it, it loads. If not, she tells you, and RukiTranslate still works there.</p>
+        <ul><li>Finds the game by itself, every place in it counts</li><li>Says if a script is working, updating or patched</li><li>New games show up without you changing anything</li></ul>
+        <div class="row" style="margin-top:20px"><a class="btn" href="#/games">See all games →</a></div>
       </div>
       <div>
-        <div class="codebox">
-          <div class="top"><span>paste in ur executor</span><button class="btn sm" data-copy="#ls">copy</button></div>
-          <pre id="ls" data-loadstring></pre>
-        </div>
-        <div class="log" id="rtlog"></div>
+        <div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>paste in your executor</span><button class="btn xs" data-copy="#ls1">copy</button></div><pre id="ls1" data-loader></pre></div>
+        <div class="mini" id="miniGames"></div>
       </div>
     </div>
   </section>
 
-  <section>
-    <span class="kicker">changelog</span>
-    <h2>whats <span class="grad">new</span></h2>
-    <div class="log" id="botlog"></div>
+  <section class="block" id="homeShows">
+    <span class="kicker">🎬 showcases</span>
+    <h2>See it <span class="grad">in action</span></h2>
+    <div class="sgrid" id="showsLatest" style="margin-top:24px"></div>
+    <div class="row"><a class="btn" href="#/showcases">All showcases →</a></div>
   </section>
 
-  <section>
+  <section class="block">
+    <span class="kicker">♡ questions</span>
+    <h2>Stuff people <span class="grad">ask a lot</span></h2>
+    <div class="faq" style="margin-top:24px">
+      <details><summary>Is it actually free?</summary><div class="ans">Yep, all of it. No premium tier, no locked commands, no "vote to unlock". Rukia just wants to hang out.</div></details>
+      <details><summary>What's the difference between Add to server and Add to DMs?</summary><div class="ans"><b>Add to server</b> puts her in a server you manage, with music, mod tools, giveaways and the updates channel. <b>Add to DMs</b> puts her on your own account instead, so her commands work anywhere, even in servers she was never invited to. You can do both.</div></details>
+      <details><summary>What is RukiLoader?</summary><div class="ans">One loadstring that works in every game. It checks which game you're in and loads the script made for it. If there isn't one yet, you get a little notification saying so, plus a button to use RukiTranslate instead since that one works everywhere.</div></details>
+      <details><summary>My game isn't supported. Can you add it?</summary><div class="ans">Maybe! Send it in the <a class="grad" href="#/recommend">Recommend tab</a> with the game link. flusterchan reads every single one, and the popular asks get made first.</div></details>
+      <details><summary>Which executors work?</summary><div class="ans">Anything that can run <code>loadstring</code> and <code>game:HttpGet</code>, which is pretty much every executor people use right now, on PC and on phone.</div></details>
+      <details><summary>Can I get banned for using scripts?</summary><div class="ans">Scripts always come with some risk, and it depends a lot on the game. If you're worried, try it on an alt first.</div></details>
+      <details><summary>How do I make her stop DMing me?</summary><div class="ans">The "why aren't you answering" messages stop with <code>/mode normal</code>. App update DMs have a <b>stop these</b> button right under them.</div></details>
+      <details><summary>Where do bot updates show up in my server?</summary><div class="ans">When she joins, she makes a private <code>#ruki-updates</code> channel that only mods and admins can see. Every bot update gets posted there. Rename it or move it if you want, just don't delete it.</div></details>
+    </div>
+  </section>
+
+  <section class="block">
     <div class="cta rv">
-      <h2>come say hi to <span class="grad">rukia</span> ♡</h2>
-      <p class="muted">free, cute, and always getting new stuff</p>
+      <video autoplay muted loop playsinline preload="none" poster="assets/info.jpg" aria-hidden="true"><source src="assets/info.mp4" type="video/mp4"></video>
+      <h2>Come say hi to <span class="grad">Rukia</span> ♡</h2>
+      <p class="muted">Free, cute, and always getting new stuff.</p>
       <div class="row">
-        <a class="btn main" data-add target="_blank" rel="noopener">✦ Add to Discord</a>
-        <a class="btn" data-support target="_blank" rel="noopener">Join the server</a>
+        <a class="btn main" data-add="server" target="_blank" rel="noopener">🏠 Add to server</a>
+        <a class="btn" data-add="dm" target="_blank" rel="noopener">💌 Add to DMs</a>
+        <a class="btn" data-link="discord" target="_blank" rel="noopener">💬 Join the Discord</a>
       </div>
     </div>
   </section>
+</section>
+
+<!-- GAMES -->
+<section class="view" data-view="games">
+  <div class="vhead"><span class="kicker">🎮 games</span><h2>Games Rukia <span class="grad">has scripts for</span></h2><p class="sub">Use RukiLoader and you never have to come back here for a new loadstring. Or grab one game's script on its own.</p></div>
+  <div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>RukiLoader · works in all of these</span><button class="btn xs" data-copy="#ls2">copy</button></div><pre id="ls2" data-loader></pre></div>
+  <div class="tools">
+    <div class="search"><input id="gq" placeholder="Search games…" autocomplete="off"><kbd>/</kbd></div>
+    <div class="filters" id="gf"><button class="fchip on" data-f="all">All</button><button class="fchip" data-f="working">🟢 Working</button><button class="fchip" data-f="updating">🟡 Updating</button><button class="fchip" data-f="patched">🔴 Patched</button></div>
+  </div>
+  <div class="ggrid" id="ggrid"></div>
+</section>
+
+<!-- SHOWCASES -->
+<section class="view" data-view="showcases">
+  <div class="vhead"><span class="kicker">🎬 showcases</span><h2>Rukia's scripts <span class="grad">in action</span></h2><p class="sub">Videos of the scripts doing their thing. Click one to watch it right here.</p></div>
+  <div class="tools"><div class="search"><input id="sq" placeholder="Search showcases…" autocomplete="off"><kbd>/</kbd></div></div>
+  <div class="sgrid" id="sgrid"></div>
+</section>
+
+<!-- COMMANDS -->
+<section class="view" data-view="commands">
+  <div class="vhead"><span class="kicker">✦ commands</span><h2>Everything she <span class="grad">can do</span></h2><p class="sub"><b data-n="cmds">150+</b> commands. Type <code>/</code> in Discord and they all show up, or search here.</p></div>
+  <div class="docs">
+    <aside class="side"><h5>Start here</h5><a href="#c-start">✦ Getting started</a><a href="#c-modes">💗 Modes</a><a href="#c-acts">🫂 Interactions</a><h5>Commands</h5><div id="cmdnav"></div></aside>
+    <div>
+      <div class="search" style="margin-bottom:24px"><input id="cq" placeholder="Search all commands…" autocomplete="off"><kbd>/</kbd></div>
+      <div class="dsec" id="c-start"><h3>✦ Getting started</h3>
+        <div class="grid two">
+          <div class="card"><h3>1. Add her</h3><p>Press <b>Add Rukia</b> up top. Pick a server, or "Add to my apps" to use her anywhere.</p></div>
+          <div class="card"><h3>2. Let her be admin</h3><p>The invite asks for Administrator so channels, music and mod tools all just work. If she's missing it, she asks once.</p></div>
+          <div class="card"><h3>3. Type <code>/help</code></h3><p>Shows everything. Server owners can set up welcome messages, the daily gif and auto translate with <code>/setup</code>.</p></div>
+          <div class="card"><h3>4. Pick a <code>/mode</code></h3><p>Flirty, nurture or tsundere changes how she talks to you. Normal is just her being her.</p></div>
+        </div>
+      </div>
+      <div class="dsec" id="c-modes"><h3>💗 Modes</h3><p>She answers your DMs and pings in that voice, and hugging or kissing her gets replies that match. Go quiet in DMs and she gets mad, every 2 minutes, up to 5 times. <code>/mode normal</code> turns it all off.</p><div class="grid four" id="modes2"></div></div>
+      <div class="dsec" id="c-acts"><h3>🫂 All interactions</h3><p>Use any of these with <code>/interact</code>, or the shortcuts like <code>/hug</code>.</p><div class="chips" id="acts"></div></div>
+      <p class="empty hide" id="noCmd"><span class="em">🔍</span>Nothing found… try another word?</p>
+      <div id="cmdsecs"></div>
+    </div>
+  </div>
+</section>
+
+<!-- UPDATES -->
+<section class="view" data-view="updates">
+  <div class="vhead"><span class="kicker">📜 updates</span><h2>What's <span class="grad">new</span></h2></div>
+  <div class="since2"><div class="card"><span>🤖 RukiRuki bot · <b data-n="version" style="display:inline;font-size:inherit">v4.0</b></span><b data-ago="bot">…</b><span>since the last bot update</span></div><div class="card"><span>❄ RukiRuki scripts</span><b data-ago="scripts">…</b><span>since the last script update</span></div></div>
+  <div class="grid two" style="align-items:start">
+    <div><h3 style="margin-bottom:14px">🤖 Bot</h3><div class="tl" id="botlog"></div></div>
+    <div><h3 style="margin-bottom:14px">❄ Scripts</h3><div class="tl" id="scriptlog"></div></div>
+  </div>
+</section>
+
+<!-- RECOMMEND -->
+<section class="view" data-view="recommend">
+  <div class="vhead"><span class="kicker">✉ recommend</span><h2>Got an idea? <span class="grad">Tell flusterchan</span></h2><p class="sub">Games you want scripts for, features, bugs, anything. It goes straight to flusterchan's DMs and the recommendations channel.</p></div>
+  <form class="form" id="askForm" autocomplete="off">
+    <div class="kinds" id="kinds"><button type="button" class="fchip on" data-k="game">🎮 A game</button><button type="button" class="fchip" data-k="script">❄ Script idea</button><button type="button" class="fchip" data-k="bug">🐛 Bug</button><button type="button" class="fchip" data-k="bot">✿ Bot idea</button><button type="button" class="fchip" data-k="other">♡ Other</button></div>
+    <div class="field" id="gameField"><label>Game link</label><input name="game" maxlength="200" placeholder="https://www.roblox.com/games/…"></div>
+    <div class="field"><label>What's up?</label><textarea name="text" maxlength="1500" placeholder="Tell her everything…" required></textarea><div class="count"><span id="cnt">0</span>/1500</div></div>
+    <div class="two"><div class="field"><label>Your name <span class="dim">(optional)</span></label><input name="name" maxlength="40" placeholder="Rukia fan #1"></div><div class="field"><label>Discord username <span class="dim">(optional, so she can reply)</span></label><input name="contact" maxlength="60" placeholder="@you"></div></div>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row" style="margin-top:4px"><button class="btn main" id="askBtn">✉ Send it</button></div>
+  </form>
+  <div class="sent hide" id="askDone"><span class="em">💌</span><h2>Sent! <span class="grad">Thank you</span></h2><p class="muted">flusterchan will see it soon. Rukia says thanks too… probably.</p><div class="row" style="justify-content:center"><button class="btn" id="askAgain">Send another</button></div></div>
+</section>
+
+<!-- OWNER -->
+<section class="view" data-view="owner">
+  <div class="vhead"><span class="kicker">✦ owner</span><h2>flusterchan's <span class="grad">corner</span></h2><p class="sub">Add scripts to RukiLoader, change statuses and add showcases. Make a key with <code>/owner sitekey</code> in Discord.</p></div>
+  <div id="ownLogin" class="panel" style="max-width:560px"><div class="field"><label>Owner key</label><input id="ownKey" type="password" placeholder="paste your key" autocomplete="off"></div><div class="row" style="margin-top:14px"><button class="btn main" id="ownGo">Unlock</button></div></div>
+  <div id="ownPanel" class="hide">
+    <div class="panel"><h3>❄ Add or update a script</h3><p class="muted" style="margin-bottom:12px">Paste the card I give you (name, game, loadstring, version, about, features, changes). Same name or same game = update.</p>
+      <div class="field"><textarea id="ownCard" placeholder="name: Blox Fruits&#10;game: https://www.roblox.com/games/…&#10;version: 1.0&#10;loadstring: loadstring(game:HttpGet(&quot;…&quot;))()&#10;&#10;about:&#10;…&#10;&#10;features:&#10;- …&#10;&#10;changes:&#10;- …"></textarea></div>
+      <div class="field" style="margin-top:10px"><label>Pictures of what it does (up to 4)</label><input id="ownPics" type="file" accept="image/*" multiple><div class="picks" id="ownPicks"></div></div>
+      <div class="row" style="margin-top:12px;align-items:center"><button class="btn main" id="ownPush">Push it</button><label class="switch"><input type="checkbox" id="ownQuiet"> don't post in the channels</label></div></div>
+    <div class="panel"><h3>🎮 Scripts</h3><div class="olist" id="ownGames"></div></div>
+    <div class="panel"><h3>🎬 Showcases</h3><div class="field"><label>YouTube links (one or a bunch, any way you want)</label><textarea id="ownLinks" style="min-height:90px" placeholder="https://youtu.be/…&#10;https://youtube.com/watch?v=…"></textarea></div>
+      <div class="row" style="margin-top:10px;align-items:center"><select id="ownShowFor" class="btn sm"><option value="">no script</option></select><button class="btn main sm" id="ownShowAdd">Add them</button></div>
+      <div class="olist" id="ownShows" style="margin-top:14px"></div></div>
+    <div class="row"><button class="btn sm" id="ownOut">Lock it again</button></div>
+  </div>
+</section>
 </main>
 
+<nav class="dock" id="dock"><a href="#/" data-tab="home"><i>🏠</i>Home</a><a href="#/games" data-tab="games"><i>🎮</i>Games</a><a href="#/showcases" data-tab="showcases"><i>🎬</i>Videos</a><a href="#/commands" data-tab="commands"><i>✦</i>Cmds</a><a href="#/recommend" data-tab="recommend"><i>✉</i>Ideas</a></nav>
+
+<div class="mascot" id="mascot" title="poke her"><img src="assets/spirit.webp" alt="Rukia's lil snow spirit" width="74" height="74"></div>
+<div class="say" id="say"></div>
+<div class="modal" id="modal"><div class="box" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+
 <footer><div class="wrap">
-  <span>❄ RukiRuki · made with love by <b>flusterchan™</b></span>
-  <span><a href="docs.html">Docs</a> · <a href="https://github.com/nilaura/RukiRuki" target="_blank" rel="noopener">GitHub</a> · <a data-support target="_blank" rel="noopener">Discord</a></span>
+  <span>❄ RukiRuki · made with love by <b>flusterchan™</b> <span class="secret" id="secret" title="✦">❄</span></span>
+  <span><label class="switch" title="soft snowy wind in the background"><input type="checkbox" id="ambient"> wind</label> · <a href="#/updates">Updates</a> · <a href="https://github.com/nilaura/RukiRuki" target="_blank" rel="noopener">GitHub</a> · <a data-link="discord" target="_blank" rel="noopener">Discord</a></span>
 </div></footer>
-<script src="app.js"></script>
+<script src="app.js" defer></script>
 </body>
 </html>
