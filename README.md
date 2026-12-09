@@ -1,6 +1,6 @@
 # RukiRuki ❄️ (˶ᵔ ᵕ ᵔ˶)
 
-rukitranslate and other ruki scrippts BWAHAHAHAHHA
+rukitranslate and other ruki scripts BWAHAHAHAHHA
 
 rukitranslate - snowy chat translator for roblox w bankai rukia everywhere ♡
 
