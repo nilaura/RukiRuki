@@ -1,9 +1,9 @@
 {
  "v": 1,
  "updated": 1796788765,
- "site": "https://nilaura.github.io/RukiRuki/",
+ "site": "https://rukiruki.web.app/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
- "loader": "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/nilaura/RukiRuki/main/RukiLoader.luau\"))()",
+ "loader": "loadstring(game:HttpGet(\"https://rukiruki.web.app/s/RukiLoader.luau\"))()",
  "universal": [
   {
    "id": "rukitranslate",
