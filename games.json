@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1796959214,
+ "updated": 1797003009,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -60,13 +60,39 @@
   {
    "id": "rukifruits",
    "added": 1796930883,
-   "status": "updating",
+   "status": "working",
    "pics": [
-    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1796930883-1.png",
-    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1796930883-2.png",
-    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1796930883-3.png"
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797003003-1.jpg",
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797003003-2.jpg",
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797003003-3.jpg"
    ],
    "log": [
+    {
+     "v": "2.4",
+     "t": 1797003003,
+     "lines": [
+      "────────────────────────",
+      "PvP",
+      "────────────────────────",
+      "cam lock, mouse lock and auto aim skills, each with its own key. press it to lock onto who ur aiming at, it stays on them at any range till u press it again",
+      "select target lets u pick who to lock onto",
+      "auto aim skills sends every skill and m1 to ur target, fruits, swords, guns and fighting styles, in shift lock too. ur camera and mouse stay where they are",
+      "cam lock and auto aim skills have their own mobile buttons",
+      "if what ur locked onto dies the lock stays on and grabs the next one with the same name",
+      "mouse lock moves ur real mouse now, doesnt fly all over the screen or let go when u move ur mouse. in shift lock it turns ur view onto the target",
+      "────────────────────────",
+      "Secret Levels",
+      "────────────────────────",
+      "all 40 quests work now, the last 5 too: fortress under fire, one last eruption, fountain wire repair, pearl of the deep and the finale",
+      "quests wait up in the air instead of standing where u spawned, boss quests way higher so the normal boss and its mobs cant burn u",
+      "awakened bosses get fought from up high with ken on and u back off at 75% hp",
+      "server hop for quests stays on after a hop, checks servers faster and only hops when servers know their next boss",
+      "pearl of the deep waits right over the clams and opens the closest one first, it doesnt wait on the underwater city door anymore",
+      "fountain wire repair only hits a wire between its sparks",
+      "fortress under fire fights the vice admiral now, before it just sat there",
+      "guns shoot for real in the colosseum quests, it used to get stuck at the colosseum"
+     ]
+    },
     {
      "v": "2.0",
      "t": 1796930883,
@@ -77,8 +103,8 @@
    ],
    "name": "RukiFruits",
    "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiFruits.luau\"))()",
-   "version": "2.0",
-   "note": "works but is in early testing release",
+   "version": "2.4",
+   "note": "still an early release",
    "about": "a whole blox fruits hub, every feature in every tab. early release, still being updated. secret quests: 33 of 40 work rn, the last 7 come in a later update. works on pc and mobile",
    "features": [
     "## Home",
@@ -284,7 +310,26 @@
     "farm, quests, kaitun, bosses, fruits, chests, tp, sea, fly, noclip, speed, hop, rejoin, esp n a lot more"
    ],
    "changes": [
-    "first release"
+    "────────────────────────",
+    "PvP",
+    "────────────────────────",
+    "cam lock, mouse lock and auto aim skills, each with its own key. press it to lock onto who ur aiming at, it stays on them at any range till u press it again",
+    "select target lets u pick who to lock onto",
+    "auto aim skills sends every skill and m1 to ur target, fruits, swords, guns and fighting styles, in shift lock too. ur camera and mouse stay where they are",
+    "cam lock and auto aim skills have their own mobile buttons",
+    "if what ur locked onto dies the lock stays on and grabs the next one with the same name",
+    "mouse lock moves ur real mouse now, doesnt fly all over the screen or let go when u move ur mouse. in shift lock it turns ur view onto the target",
+    "────────────────────────",
+    "Secret Levels",
+    "────────────────────────",
+    "all 40 quests work now, the last 5 too: fortress under fire, one last eruption, fountain wire repair, pearl of the deep and the finale",
+    "quests wait up in the air instead of standing where u spawned, boss quests way higher so the normal boss and its mobs cant burn u",
+    "awakened bosses get fought from up high with ken on and u back off at 75% hp",
+    "server hop for quests stays on after a hop, checks servers faster and only hops when servers know their next boss",
+    "pearl of the deep waits right over the clams and opens the closest one first, it doesnt wait on the underwater city door anymore",
+    "fountain wire repair only hits a wire between its sparks",
+    "fortress under fire fights the vice admiral now, before it just sat there",
+    "guns shoot for real in the colosseum quests, it used to get stuck at the colosseum"
    ],
    "universe": 994732206,
    "root": 2753915549,
@@ -294,7 +339,7 @@
    "places": [
     2753915549
    ],
-   "updated": 1796930883,
+   "updated": 1797003003,
    "status_t": 1796959214
   }
  ]
