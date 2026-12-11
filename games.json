@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1796934173,
+ "updated": 1796959214,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -60,7 +60,7 @@
   {
    "id": "rukifruits",
    "added": 1796930883,
-   "status": "working",
+   "status": "updating",
    "pics": [
     "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1796930883-1.png",
     "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1796930883-2.png",
@@ -78,7 +78,7 @@
    "name": "RukiFruits",
    "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiFruits.luau\"))()",
    "version": "2.0",
-   "note": "still being updated",
+   "note": "works but is in early testing release",
    "about": "a whole blox fruits hub, every feature in every tab. early release, still being updated. secret quests: 33 of 40 work rn, the last 7 come in a later update. works on pc and mobile",
    "features": [
     "## Home",
@@ -294,7 +294,8 @@
    "places": [
     2753915549
    ],
-   "updated": 1796930883
+   "updated": 1796930883,
+   "status_t": 1796959214
   }
  ]
 }
