@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797089442,
+ "updated": 1797089593,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -62,9 +62,9 @@
    "added": 1796930883,
    "status": "working",
    "pics": [
-    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797089436-1.jpg",
-    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797089436-2.jpg",
-    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797089436-3.jpg"
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797089587-1.jpg",
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797089587-2.jpg",
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukifruits/1797089587-3.jpg"
    ],
    "log": [
     {
