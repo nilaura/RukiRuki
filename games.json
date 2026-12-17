@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797533522,
+ "updated": 1797543481,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -64,6 +64,37 @@
    "pics": [],
    "log": [
     {
+     "v": "1.7",
+     "t": 1797543481,
+     "lines": [
+      "❄ Farm",
+      "full course reworked, it doesnt crash anymore & wins every run (~15.8m coins a run)",
+      "farm speed slider, up to 10k",
+      "distance mode: pick how far u land, up to 5m meters, pays way more",
+      "end run button",
+      "auto finish",
+      "auto farm now waits for upgrades & equips ur best bike",
+      "❄ Bike",
+      "noclip",
+      "tween ride",
+      "❄ Upgrades",
+      "auto upgrade bike, boosts, income & coin luck separately",
+      "auto upgrades are way faster now",
+      "faster auto rebirth",
+      "❄ Pets",
+      "egg list for every world + best egg in ur world",
+      "auto merge pets",
+      "❄ Rewards",
+      "auto watch ads",
+      "❄ Home",
+      "bike limits: top speed, max run speed & fastest run time for ur bike",
+      "total distance & best time in stats",
+      "bug fixes:",
+      "fixed full course crashing & falling off the map",
+      "fixed full course not giving wins"
+     ]
+    },
+    {
      "v": "1.0",
      "t": 1797533522,
      "lines": []
@@ -71,8 +102,8 @@
    ],
    "name": "RukiBikeDownhill",
    "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiBikeDownhill.luau\"))()",
-   "version": "1.0",
-   "note": "this was for fun",
+   "version": "1.7",
+   "note": "sorries i got addicted to this game",
    "about": "a ride a bike downhill hub w auto farm (i got about 3.5k coins a min on a fresh acc), free gamepasses, copy stats of any bike, remove speed limit, no crash, free rockets , free moon gravity. u can mod ur bike & drive urself, it pushes you so u don't stop/slow down , when u hold accel. works on pc and mobile !",
    "features": [
     "## Farm",
@@ -145,7 +176,34 @@
    "places": [
     133309434067088
    ],
-   "updated": 1797533522
+   "updated": 1797543481,
+   "changes": [
+    "❄ Farm",
+    "full course reworked, it doesnt crash anymore & wins every run (~15.8m coins a run)",
+    "farm speed slider, up to 10k",
+    "distance mode: pick how far u land, up to 5m meters, pays way more",
+    "end run button",
+    "auto finish",
+    "auto farm now waits for upgrades & equips ur best bike",
+    "❄ Bike",
+    "noclip",
+    "tween ride",
+    "❄ Upgrades",
+    "auto upgrade bike, boosts, income & coin luck separately",
+    "auto upgrades are way faster now",
+    "faster auto rebirth",
+    "❄ Pets",
+    "egg list for every world + best egg in ur world",
+    "auto merge pets",
+    "❄ Rewards",
+    "auto watch ads",
+    "❄ Home",
+    "bike limits: top speed, max run speed & fastest run time for ur bike",
+    "total distance & best time in stats",
+    "bug fixes:",
+    "fixed full course crashing & falling off the map",
+    "fixed full course not giving wins"
+   ]
   },
   {
    "id": "rukifruits",
