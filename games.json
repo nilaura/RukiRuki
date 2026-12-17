@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797471677,
+ "updated": 1797474489,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -57,6 +57,85 @@
   }
  ],
  "games": [
+  {
+   "id": "rukinotoriety",
+   "added": 1797474485,
+   "status": "working",
+   "pics": [
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukinotoriety/1797474485-1.jpg",
+    "https://raw.githubusercontent.com/nilaura/RukiRuki/main/media/rukinotoriety/1797474485-2.jpg"
+   ],
+   "log": [
+    {
+     "v": "1.0",
+     "t": 1797474485,
+     "lines": []
+    }
+   ],
+   "name": "RukiNotoriety",
+   "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiNotoriety.luau\"))()",
+   "version": "1.0",
+   "note": "first release",
+   "about": "a notoriety hub w kill all, silent aim, aimbot, auto shoot n esp for npcs n security cameras. keyless, works on pc and mobile (it detects phones n uses the games own touch buttons)",
+   "features": [
+    "## Home",
+    "Music: load music on or off",
+    "Heist: police, guards, civilians n cameras left",
+    "Aim: who ur locked on n how far",
+    "## Combat",
+    "### Silent Aim",
+    "Silent Aim: shots go into the closest target in the fov circle",
+    "Hit Chance",
+    "Auto Shoot: fires by itself when a target is locked",
+    "Shot Delay",
+    "Auto Mask And Gun: masks up n pulls a gun out for kill all n auto shoot",
+    "Weapon To Draw: pick which of ur guns comes out",
+    "### Kill All",
+    "Kill All: shoots every enemy u can see, any direction, one by one",
+    "Kill All Range",
+    "### Aimbot",
+    "Aimbot: turns ur camera onto the target",
+    "Aimbot Mode: hold right click or always",
+    "Smoothness",
+    "### Targeting",
+    "Targets: police, guards, civilians, cameras",
+    "Aim Part: head or torso",
+    "FOV Radius n Show FOV Circle",
+    "Visible Only",
+    "## Visuals",
+    "### ESP",
+    "NPC ESP: type, health n distance through walls",
+    "Show: police, guards, civilians",
+    "Show Health",
+    "Camera ESP: every working camera w its name",
+    "Loot ESP: bags, lootables, keycards, ammo",
+    "### World",
+    "Full Bright",
+    "No Fog",
+    "## Misc",
+    "### Lobby",
+    "Auto Play: presses play n quickplay",
+    "Auto Execute: loads again in the heist",
+    "### Player",
+    "Anti AFK",
+    "Panic: turns everything off",
+    "### Screen Buttons",
+    "on-screen buttons for mobile, they come on by themselves on phones n tablets",
+    "## Info",
+    "credits, discord, site, update logs, recommendations",
+    "### cmd bar (;)",
+    "silent, aimbot, killall, autoshoot, esp, camesp, lootesp, fullbright, play, panic"
+   ],
+   "universe": 16680835,
+   "root": 21532277,
+   "game_name": "Notoriety: A PAYDAY® Experience",
+   "icon": "https://tr.rbxcdn.com/180DAY-c1ce934f7a3641d6ca8d054dcdbdd3fc/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-dcb54884f265250ef7a382204bc6dd2d/768/432/Image/Png/noFilter",
+   "places": [
+    21532277
+   ],
+   "updated": 1797474485
+  },
   {
    "id": "rukifruits",
    "added": 1796930883,
