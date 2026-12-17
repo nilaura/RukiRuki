@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797471644,
+ "updated": 1797471677,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -142,7 +142,7 @@
    "name": "RukiFruits",
    "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiFruits.luau\"))()",
    "version": "3.0",
-   "note": "( this was a reccomendation <3 )",
+   "note": "Version 3.0, Fully Working.",
    "about": "a whole blox fruits hub, every feature in every tab. early release, still being updated. secret quests: 33 of 40 work rn, the last 7 come in a later update. works on pc and mobile",
    "features": [
     "## Home",
@@ -364,7 +364,7 @@
     2753915549
    ],
    "updated": 1797471644,
-   "status_t": 1796959214
+   "status_t": 1797471677
   },
   {
    "id": "rukitokyohigh",
