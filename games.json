@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797730696,
+ "updated": 1797731024,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -514,7 +514,10 @@
     "farm, quests, kaitun, bosses, fruits, chests, tp, sea, fly, noclip, speed, hop, rejoin, esp n a lot more"
    ],
    "changes": [
-    "bug fixes:",
+    "( if not ill hang myself )",
+    "❄ bug fixes",
+    "fixed auto aim skills lagging more & more till u re-executed, mostly on mac & windows executors like opiumware/madium/macsploit/xeno/solara",
+    "re-executing doesnt stack more lag anymore",
     "fixed the menu not opening & the game freezing on some executors like madium",
     "fixed a lag spike every minute on those executors"
    ],
