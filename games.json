@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797730626,
+ "updated": 1797730664,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
