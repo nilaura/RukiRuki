@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1797554629,
+ "updated": 1797730542,
  "site": "https://rukiruki.pages.dev/",
  "discord": "https://discord.com/invite/XjuznVzQ6p",
  "loader": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiLoader.luau\"))()",
@@ -216,6 +216,15 @@
    ],
    "log": [
     {
+     "v": "3.2",
+     "t": 1797730542,
+     "lines": [
+      "bug fixes:",
+      "fixed the menu not opening & the game freezing on some executors like madium",
+      "fixed a lag spike every minute on those executors"
+     ]
+    },
+    {
      "v": "3.1",
      "t": 1797554629,
      "lines": [
@@ -298,7 +307,7 @@
    ],
    "name": "RukiFruits",
    "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiFruits.luau\"))()",
-   "version": "3.1",
+   "version": "3.2",
    "note": "lagfixes",
    "about": "a whole blox fruits hub, every feature in every tab. early release, still being updated. secret quests: 33 of 40 work rn, the last 7 come in a later update. works on pc and mobile",
    "features": [
@@ -517,7 +526,7 @@
    "places": [
     2753915549
    ],
-   "updated": 1797554629,
+   "updated": 1797730542,
    "status_t": 1797471677
   },
   {
