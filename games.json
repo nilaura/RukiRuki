@@ -70,7 +70,7 @@
     }
    ],
    "name": "Ruki: After Future",
-   "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/Ruki%3A%20After%20Future.luau\"))()",
+   "load": "loadstring(game:HttpGet(\"https://rukiruki.pages.dev/s/RukiAfterFuture.luau\"))()",
    "version": "1.1",
    "note": "first release",
    "about": "an after future hub w a beam nuke that hits from anywhere on the map, auto beam clash, auto unlock forms, crush launch n auto farm. keyless, works on pc and mobile",
